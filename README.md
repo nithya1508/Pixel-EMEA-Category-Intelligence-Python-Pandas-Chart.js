@@ -25,7 +25,8 @@ Q1/Q2 gap represents the biggest structural risk — units drop ~50% off-cycle
 
 
 Strategic Recommendations
-InitiativeProjected Impact01 Q1–Q2 Promotional Bridge (Samsung trade-in)+18K 
+InitiativeProjected 
+Impact01 Q1–Q2 Promotional Bridge (Samsung trade-in)+18K 
 units02 UAE Premium Tier Acceleration+£12M 
 revenue03 Scale Online Direct: 26% → 35%+4.2pp gross 
 margin04 Formalise Samsung Switcher Programme2.1M addressable 
