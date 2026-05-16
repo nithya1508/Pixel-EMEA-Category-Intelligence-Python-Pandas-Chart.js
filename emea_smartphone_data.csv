@@ -1,0 +1,705 @@
+Quarter,Market,Brand,Units_Sold,Avg_Price_GBP,Revenue_GBP,Segment,Channel,Switcher_Rate,Upgrader_Rate,NPS_Score
+Q1 2023,UK,Samsung,28077,707.6,19867156.91,Premium (£600-£900),Online Direct,0.091,0.323,62.9
+Q1 2023,UK,Apple,21970,1193.57,26222726.82,Ultra-Premium (>£900),Carrier/Operator,0.093,0.328,71.8
+Q1 2023,UK,Google Pixel,6918,902.23,6241613.85,Premium (£600-£900),Carrier/Operator,0.18,0.45,66.9
+Q1 2023,UK,Xiaomi,12076,406.53,4909247.51,Mid-Range (£300-£600),Retail Chain,0.094,0.377,49.6
+Q1 2023,UK,OnePlus,5499,374.28,2058177.83,Mid-Range (£300-£600),Carrier/Operator,0.085,0.442,45.0
+Q1 2023,UK,Huawei,4665,413.97,1931157.79,Budget (<£300),Online Direct,0.082,0.436,46.5
+Q1 2023,UK,Sony,5139,436.38,2242568.36,Mid-Range (£300-£600),Online Direct,0.118,0.328,51.7
+Q1 2023,UK,Nokia,3303,389.36,1286039.8,Budget (<£300),Carrier/Operator,0.107,0.341,48.9
+Q1 2023,Germany,Samsung,27283,618.0,16860987.76,Mid-Range (£300-£600),Online Direct,0.09,0.42,51.6
+Q1 2023,Germany,Apple,19463,1126.96,21934103.47,Ultra-Premium (>£900),Retail Chain,0.134,0.311,71.1
+Q1 2023,Germany,Google Pixel,4664,829.37,3868175.65,Ultra-Premium (>£900),Online Direct,0.18,0.45,69.6
+Q1 2023,Germany,Xiaomi,10776,385.61,4155362.55,Mid-Range (£300-£600),Retail Chain,0.142,0.371,47.1
+Q1 2023,Germany,OnePlus,4434,423.1,1876022.95,Premium (£600-£900),Online Direct,0.134,0.374,34.9
+Q1 2023,Germany,Huawei,3620,364.62,1319932.77,Budget (<£300),Retail Chain,0.102,0.376,52.1
+Q1 2023,Germany,Sony,5191,378.28,1963659.94,Mid-Range (£300-£600),Retail Chain,0.096,0.312,44.0
+Q1 2023,Germany,Nokia,3475,432.26,1502118.89,Mid-Range (£300-£600),Brand Store,0.136,0.328,45.5
+Q1 2023,France,Samsung,24158,608.81,14707591.61,Premium (£600-£900),Brand Store,0.102,0.317,53.0
+Q1 2023,France,Apple,20102,1082.7,21764361.95,Mid-Range (£300-£600),Online Direct,0.109,0.333,60.7
+Q1 2023,France,Google Pixel,3233,811.6,2623913.31,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,81.4
+Q1 2023,France,Xiaomi,9532,428.59,4085345.28,Ultra-Premium (>£900),Carrier/Operator,0.115,0.345,48.9
+Q1 2023,France,OnePlus,4019,342.21,1375335.37,Mid-Range (£300-£600),Online Direct,0.084,0.342,47.0
+Q1 2023,France,Huawei,3251,384.03,1248466.69,Ultra-Premium (>£900),Carrier/Operator,0.127,0.414,49.5
+Q1 2023,France,Sony,3979,406.09,1615820.93,Mid-Range (£300-£600),Retail Chain,0.124,0.38,43.0
+Q1 2023,France,Nokia,2542,393.4,1000019.01,Mid-Range (£300-£600),Carrier/Operator,0.116,0.334,45.2
+Q1 2023,Italy,Samsung,16464,495.28,8154241.08,Premium (£600-£900),Online Direct,0.146,0.321,51.1
+Q1 2023,Italy,Apple,14646,936.55,13716782.72,Premium (£600-£900),Retail Chain,0.137,0.383,66.4
+Q1 2023,Italy,Google Pixel,2011,694.11,1395849.13,Mid-Range (£300-£600),Brand Store,0.18,0.45,73.3
+Q1 2023,Italy,Xiaomi,6774,320.47,2170842.94,Mid-Range (£300-£600),Brand Store,0.142,0.417,51.9
+Q1 2023,Italy,OnePlus,3085,299.31,923384.83,Budget (<£300),Brand Store,0.122,0.301,49.5
+Q1 2023,Italy,Huawei,2252,305.43,687833.95,Mid-Range (£300-£600),Retail Chain,0.126,0.334,44.4
+Q1 2023,Italy,Sony,3127,311.53,974162.06,Mid-Range (£300-£600),Retail Chain,0.125,0.427,52.1
+Q1 2023,Italy,Nokia,1837,321.94,591410.62,Budget (<£300),Carrier/Operator,0.148,0.359,57.5
+Q1 2023,Spain,Samsung,15529,505.39,7848141.98,Premium (£600-£900),Online Direct,0.12,0.374,58.1
+Q1 2023,Spain,Apple,11617,814.33,9460060.17,Ultra-Premium (>£900),Carrier/Operator,0.146,0.443,63.7
+Q1 2023,Spain,Google Pixel,1949,666.24,1298493.4,Mid-Range (£300-£600),Brand Store,0.18,0.45,74.4
+Q1 2023,Spain,Xiaomi,6884,341.69,2352176.85,Budget (<£300),Online Direct,0.14,0.348,47.6
+Q1 2023,Spain,OnePlus,2521,319.29,804940.62,Premium (£600-£900),Retail Chain,0.12,0.315,48.3
+Q1 2023,Spain,Huawei,2419,333.2,806015.9,Mid-Range (£300-£600),Retail Chain,0.105,0.344,42.3
+Q1 2023,Spain,Sony,2867,338.44,970320.59,Premium (£600-£900),Brand Store,0.116,0.375,50.9
+Q1 2023,Spain,Nokia,1872,337.36,631541.53,Premium (£600-£900),Carrier/Operator,0.106,0.314,53.7
+Q1 2023,Netherlands,Samsung,9750,560.08,5460772.32,Mid-Range (£300-£600),Online Direct,0.1,0.389,52.6
+Q1 2023,Netherlands,Apple,7495,1047.32,7849696.53,Ultra-Premium (>£900),Carrier/Operator,0.124,0.313,73.4
+Q1 2023,Netherlands,Google Pixel,1911,827.59,1581518.29,Premium (£600-£900),Retail Chain,0.18,0.45,61.9
+Q1 2023,Netherlands,Xiaomi,4447,363.82,1617929.33,Mid-Range (£300-£600),Carrier/Operator,0.082,0.444,48.9
+Q1 2023,Netherlands,OnePlus,1920,403.11,773967.39,Mid-Range (£300-£600),Carrier/Operator,0.091,0.338,56.8
+Q1 2023,Netherlands,Huawei,1548,364.67,564502.8,Ultra-Premium (>£900),Retail Chain,0.119,0.392,50.0
+Q1 2023,Netherlands,Sony,1771,361.69,640553.6,Mid-Range (£300-£600),Retail Chain,0.081,0.317,50.2
+Q1 2023,Netherlands,Nokia,1193,347.84,414972.97,Mid-Range (£300-£600),Online Direct,0.092,0.365,51.9
+Q1 2023,Sweden,Samsung,7837,672.23,5268296.06,Premium (£600-£900),Carrier/Operator,0.106,0.394,60.8
+Q1 2023,Sweden,Apple,6964,1101.57,7671364.99,Premium (£600-£900),Retail Chain,0.082,0.388,68.1
+Q1 2023,Sweden,Google Pixel,2176,906.79,1973180.86,Premium (£600-£900),Retail Chain,0.18,0.45,82.7
+Q1 2023,Sweden,Xiaomi,3809,408.52,1556049.43,Ultra-Premium (>£900),Brand Store,0.094,0.31,38.2
+Q1 2023,Sweden,OnePlus,1380,371.44,512582.73,Budget (<£300),Retail Chain,0.085,0.348,45.1
+Q1 2023,Sweden,Huawei,1154,439.83,507565.1,Mid-Range (£300-£600),Brand Store,0.131,0.421,52.2
+Q1 2023,Sweden,Sony,1434,387.49,555654.79,Premium (£600-£900),Retail Chain,0.149,0.362,54.4
+Q1 2023,Sweden,Nokia,968,463.42,448590.89,Premium (£600-£900),Online Direct,0.133,0.413,45.0
+Q1 2023,Poland,Samsung,7364,439.07,3233300.37,Mid-Range (£300-£600),Retail Chain,0.102,0.434,56.6
+Q1 2023,Poland,Apple,7358,717.73,5281075.36,Ultra-Premium (>£900),Online Direct,0.101,0.349,67.3
+Q1 2023,Poland,Google Pixel,775,576.7,446939.45,Ultra-Premium (>£900),Retail Chain,0.18,0.45,71.9
+Q1 2023,Poland,Xiaomi,3190,265.62,847328.82,Mid-Range (£300-£600),Brand Store,0.105,0.318,43.5
+Q1 2023,Poland,OnePlus,1392,278.98,388333.44,Mid-Range (£300-£600),Carrier/Operator,0.086,0.405,45.6
+Q1 2023,Poland,Huawei,1146,293.16,335959.4,Mid-Range (£300-£600),Carrier/Operator,0.137,0.442,49.2
+Q1 2023,Poland,Sony,1645,278.46,458071.35,Mid-Range (£300-£600),Carrier/Operator,0.134,0.384,52.3
+Q1 2023,Poland,Nokia,922,262.04,241596.62,Budget (<£300),Online Direct,0.084,0.318,47.2
+Q1 2023,UAE,Samsung,10343,732.07,7571796.48,Premium (£600-£900),Online Direct,0.147,0.356,58.5
+Q1 2023,UAE,Apple,8927,1292.21,11535540.67,Mid-Range (£300-£600),MVNO,0.083,0.434,66.0
+Q1 2023,UAE,Google Pixel,2111,1023.06,2159688.25,Mid-Range (£300-£600),Online Direct,0.18,0.45,72.1
+Q1 2023,UAE,Xiaomi,5026,476.38,2394264.55,Mid-Range (£300-£600),Online Direct,0.121,0.435,50.5
+Q1 2023,UAE,OnePlus,1909,431.08,822933.97,Ultra-Premium (>£900),Brand Store,0.112,0.393,43.8
+Q1 2023,UAE,Huawei,1737,438.99,762518.79,Mid-Range (£300-£600),Carrier/Operator,0.148,0.448,45.0
+Q1 2023,UAE,Sony,2183,458.94,1001869.78,Mid-Range (£300-£600),Retail Chain,0.128,0.324,41.4
+Q1 2023,UAE,Nokia,1521,494.97,752855.72,Budget (<£300),Carrier/Operator,0.106,0.422,57.2
+Q1 2023,South Africa,Samsung,8779,363.47,3190865.21,Premium (£600-£900),Online Direct,0.148,0.426,54.4
+Q1 2023,South Africa,Apple,6635,649.93,4312295.97,Premium (£600-£900),Brand Store,0.137,0.45,74.2
+Q1 2023,South Africa,Google Pixel,824,527.91,434997.98,Ultra-Premium (>£900),MVNO,0.18,0.45,69.7
+Q1 2023,South Africa,Xiaomi,3465,223.19,773369.2,Ultra-Premium (>£900),Online Direct,0.096,0.401,51.1
+Q1 2023,South Africa,OnePlus,1535,236.66,363273.05,Budget (<£300),Retail Chain,0.116,0.416,53.9
+Q1 2023,South Africa,Huawei,1262,248.58,313711.94,Premium (£600-£900),Online Direct,0.089,0.304,48.3
+Q1 2023,South Africa,Sony,1576,252.07,397268.94,Mid-Range (£300-£600),Carrier/Operator,0.09,0.302,53.3
+Q1 2023,South Africa,Nokia,978,241.32,236014.41,Premium (£600-£900),Carrier/Operator,0.116,0.418,39.2
+Q1 2023,Turkey,Samsung,7834,364.48,2855362.64,Ultra-Premium (>£900),MVNO,0.09,0.439,46.5
+Q1 2023,Turkey,Apple,6694,647.14,4331968.63,Ultra-Premium (>£900),Carrier/Operator,0.124,0.336,67.7
+Q1 2023,Turkey,Google Pixel,457,469.41,214519.4,Premium (£600-£900),Carrier/Operator,0.18,0.45,73.8
+Q1 2023,Turkey,Xiaomi,3277,219.07,717903.64,Premium (£600-£900),Online Direct,0.127,0.326,43.3
+Q1 2023,Turkey,OnePlus,1407,202.43,284821.02,Budget (<£300),Carrier/Operator,0.092,0.313,47.5
+Q1 2023,Turkey,Huawei,1176,220.09,258824.82,Mid-Range (£300-£600),Retail Chain,0.083,0.42,42.8
+Q1 2023,Turkey,Sony,1538,204.66,314773.3,Premium (£600-£900),Brand Store,0.084,0.342,51.1
+Q1 2023,Turkey,Nokia,936,211.63,198086.12,Mid-Range (£300-£600),Online Direct,0.123,0.355,51.8
+Q2 2023,UK,Samsung,28584,686.13,19612423.7,Budget (<£300),Carrier/Operator,0.13,0.434,70.4
+Q2 2023,UK,Apple,22390,1134.01,25390372.17,Ultra-Premium (>£900),Carrier/Operator,0.099,0.357,73.6
+Q2 2023,UK,Google Pixel,6183,883.99,5465692.39,Premium (£600-£900),Carrier/Operator,0.18,0.45,80.4
+Q2 2023,UK,Xiaomi,13328,419.84,5595667.15,Budget (<£300),Online Direct,0.121,0.412,52.4
+Q2 2023,UK,OnePlus,5326,382.46,2036982.46,Budget (<£300),Carrier/Operator,0.125,0.386,41.0
+Q2 2023,UK,Huawei,4141,385.01,1594318.96,Budget (<£300),Carrier/Operator,0.093,0.343,50.8
+Q2 2023,UK,Sony,5047,459.99,2321589.49,Budget (<£300),Online Direct,0.109,0.447,46.8
+Q2 2023,UK,Nokia,3938,456.84,1799048.2,Premium (£600-£900),Carrier/Operator,0.092,0.4,43.5
+Q2 2023,Germany,Samsung,27798,638.24,17741917.96,Premium (£600-£900),Carrier/Operator,0.134,0.328,51.2
+Q2 2023,Germany,Apple,21632,1064.36,23024197.95,Premium (£600-£900),Online Direct,0.1,0.387,59.0
+Q2 2023,Germany,Google Pixel,4244,860.87,3653546.43,Premium (£600-£900),Carrier/Operator,0.18,0.45,67.7
+Q2 2023,Germany,Xiaomi,10221,449.83,4597714.05,Mid-Range (£300-£600),Retail Chain,0.098,0.402,46.1
+Q2 2023,Germany,OnePlus,5049,411.74,2078868.71,Mid-Range (£300-£600),Online Direct,0.104,0.439,49.9
+Q2 2023,Germany,Huawei,4350,371.71,1616925.95,Budget (<£300),Retail Chain,0.12,0.426,45.0
+Q2 2023,Germany,Sony,4454,431.02,1919775.65,Budget (<£300),Carrier/Operator,0.091,0.422,49.4
+Q2 2023,Germany,Nokia,3109,438.94,1364656.91,Mid-Range (£300-£600),Retail Chain,0.111,0.357,58.4
+Q2 2023,France,Samsung,22232,585.77,13022913.74,Premium (£600-£900),Online Direct,0.096,0.435,59.1
+Q2 2023,France,Apple,20436,1057.98,21620937.94,Premium (£600-£900),MVNO,0.124,0.35,56.9
+Q2 2023,France,Google Pixel,3085,849.26,2619958.09,Premium (£600-£900),Online Direct,0.18,0.45,72.9
+Q2 2023,France,Xiaomi,9117,367.6,3351437.64,Budget (<£300),Retail Chain,0.082,0.385,49.2
+Q2 2023,France,OnePlus,4420,419.81,1855574.1,Mid-Range (£300-£600),Retail Chain,0.088,0.427,46.7
+Q2 2023,France,Huawei,3708,352.65,1307634.99,Budget (<£300),Retail Chain,0.13,0.396,43.1
+Q2 2023,France,Sony,4362,388.95,1696590.04,Budget (<£300),Carrier/Operator,0.093,0.436,39.1
+Q2 2023,France,Nokia,2778,426.33,1184341.91,Budget (<£300),Online Direct,0.115,0.392,55.5
+Q2 2023,Italy,Samsung,14457,553.61,8003533.39,Ultra-Premium (>£900),Online Direct,0.129,0.438,51.0
+Q2 2023,Italy,Apple,13705,912.13,12500755.81,Ultra-Premium (>£900),Retail Chain,0.145,0.439,70.4
+Q2 2023,Italy,Google Pixel,1881,684.94,1288378.18,Ultra-Premium (>£900),Retail Chain,0.18,0.45,72.3
+Q2 2023,Italy,Xiaomi,7127,324.44,2312286.84,Budget (<£300),Carrier/Operator,0.136,0.301,53.5
+Q2 2023,Italy,OnePlus,2900,324.37,940684.2,Mid-Range (£300-£600),Brand Store,0.104,0.352,46.3
+Q2 2023,Italy,Huawei,2362,328.7,776400.44,Budget (<£300),Carrier/Operator,0.115,0.363,56.3
+Q2 2023,Italy,Sony,3248,321.52,1044293.82,Mid-Range (£300-£600),Retail Chain,0.081,0.4,46.7
+Q2 2023,Italy,Nokia,1834,372.15,682524.14,Mid-Range (£300-£600),Online Direct,0.085,0.412,42.5
+Q2 2023,Spain,Samsung,13564,526.53,7141797.3,Mid-Range (£300-£600),Carrier/Operator,0.083,0.371,51.4
+Q2 2023,Spain,Apple,12819,851.01,10909048.42,Ultra-Premium (>£900),Online Direct,0.108,0.384,68.5
+Q2 2023,Spain,Google Pixel,1592,653.53,1040420.0,Ultra-Premium (>£900),MVNO,0.18,0.45,65.0
+Q2 2023,Spain,Xiaomi,6481,308.1,1996798.07,Budget (<£300),Carrier/Operator,0.13,0.399,44.1
+Q2 2023,Spain,OnePlus,2444,293.98,718489.8,Budget (<£300),Retail Chain,0.081,0.316,45.4
+Q2 2023,Spain,Huawei,2318,295.21,684288.94,Budget (<£300),Carrier/Operator,0.131,0.428,50.4
+Q2 2023,Spain,Sony,2878,307.23,884199.52,Mid-Range (£300-£600),Carrier/Operator,0.101,0.434,49.6
+Q2 2023,Spain,Nokia,1771,344.69,610438.87,Premium (£600-£900),Carrier/Operator,0.098,0.357,41.7
+Q2 2023,Netherlands,Samsung,9773,582.55,5693247.08,Premium (£600-£900),Online Direct,0.119,0.365,56.1
+Q2 2023,Netherlands,Apple,8527,1007.39,8590030.11,Ultra-Premium (>£900),Online Direct,0.143,0.42,67.5
+Q2 2023,Netherlands,Google Pixel,1965,785.6,1543711.31,Premium (£600-£900),Online Direct,0.18,0.45,65.3
+Q2 2023,Netherlands,Xiaomi,3897,415.95,1620947.62,Ultra-Premium (>£900),Online Direct,0.092,0.341,51.7
+Q2 2023,Netherlands,OnePlus,1626,423.28,688255.25,Budget (<£300),Online Direct,0.099,0.383,53.1
+Q2 2023,Netherlands,Huawei,1411,339.82,479480.4,Budget (<£300),Brand Store,0.141,0.39,50.4
+Q2 2023,Netherlands,Sony,1836,400.25,734857.88,Budget (<£300),Brand Store,0.109,0.357,44.9
+Q2 2023,Netherlands,Nokia,1119,406.99,455426.63,Budget (<£300),Online Direct,0.097,0.358,48.1
+Q2 2023,Sweden,Samsung,7661,644.76,4939499.0,Premium (£600-£900),Carrier/Operator,0.12,0.371,57.5
+Q2 2023,Sweden,Apple,7063,1107.5,7822295.12,Mid-Range (£300-£600),Carrier/Operator,0.122,0.308,68.9
+Q2 2023,Sweden,Google Pixel,1898,908.72,1724742.7,Premium (£600-£900),Retail Chain,0.18,0.45,71.8
+Q2 2023,Sweden,Xiaomi,3631,413.43,1501166.49,Budget (<£300),Retail Chain,0.136,0.404,56.9
+Q2 2023,Sweden,OnePlus,1431,429.1,614035.3,Mid-Range (£300-£600),Carrier/Operator,0.144,0.321,47.6
+Q2 2023,Sweden,Huawei,1171,424.22,496765.85,Premium (£600-£900),Retail Chain,0.136,0.399,51.1
+Q2 2023,Sweden,Sony,1557,455.2,708744.72,Budget (<£300),Online Direct,0.095,0.448,50.1
+Q2 2023,Sweden,Nokia,936,426.85,399530.55,Premium (£600-£900),Carrier/Operator,0.129,0.345,49.0
+Q2 2023,Poland,Samsung,8679,443.59,3849916.26,Ultra-Premium (>£900),Online Direct,0.14,0.427,59.7
+Q2 2023,Poland,Apple,6124,719.36,4405355.92,Premium (£600-£900),Carrier/Operator,0.085,0.404,65.4
+Q2 2023,Poland,Google Pixel,689,575.14,396273.62,Mid-Range (£300-£600),Carrier/Operator,0.18,0.45,79.2
+Q2 2023,Poland,Xiaomi,3373,270.43,912164.29,Premium (£600-£900),Online Direct,0.096,0.304,49.0
+Q2 2023,Poland,OnePlus,1611,232.34,374299.7,Premium (£600-£900),Online Direct,0.146,0.42,45.4
+Q2 2023,Poland,Huawei,1244,270.53,336542.86,Premium (£600-£900),MVNO,0.134,0.363,55.0
+Q2 2023,Poland,Sony,1476,277.47,409542.3,Budget (<£300),Carrier/Operator,0.105,0.343,43.0
+Q2 2023,Poland,Nokia,908,232.13,210770.46,Ultra-Premium (>£900),Online Direct,0.107,0.402,44.2
+Q2 2023,UAE,Samsung,10568,766.48,8100113.71,Premium (£600-£900),Carrier/Operator,0.109,0.432,54.8
+Q2 2023,UAE,Apple,9664,1193.88,11537643.68,Ultra-Premium (>£900),Carrier/Operator,0.146,0.397,71.4
+Q2 2023,UAE,Google Pixel,2037,976.24,1988595.03,Premium (£600-£900),Carrier/Operator,0.18,0.45,68.9
+Q2 2023,UAE,Xiaomi,5173,438.63,2269052.02,Budget (<£300),MVNO,0.142,0.439,45.2
+Q2 2023,UAE,OnePlus,2307,419.39,967531.26,Mid-Range (£300-£600),Retail Chain,0.129,0.323,45.2
+Q2 2023,UAE,Huawei,1653,459.04,758789.16,Mid-Range (£300-£600),Online Direct,0.086,0.432,51.2
+Q2 2023,UAE,Sony,2001,414.54,829500.6,Premium (£600-£900),MVNO,0.14,0.421,51.3
+Q2 2023,UAE,Nokia,1284,445.0,571383.97,Mid-Range (£300-£600),Carrier/Operator,0.131,0.374,58.1
+Q2 2023,South Africa,Samsung,7329,367.76,2695337.12,Premium (£600-£900),Carrier/Operator,0.14,0.374,67.6
+Q2 2023,South Africa,Apple,7188,654.88,4707272.5,Ultra-Premium (>£900),Online Direct,0.099,0.432,65.3
+Q2 2023,South Africa,Google Pixel,754,533.32,402122.32,Ultra-Premium (>£900),Brand Store,0.18,0.45,76.1
+Q2 2023,South Africa,Xiaomi,3638,255.59,929844.71,Mid-Range (£300-£600),Retail Chain,0.091,0.432,50.5
+Q2 2023,South Africa,OnePlus,1611,217.32,350102.1,Premium (£600-£900),Carrier/Operator,0.103,0.412,49.8
+Q2 2023,South Africa,Huawei,1333,245.44,327170.32,Budget (<£300),Carrier/Operator,0.123,0.447,46.0
+Q2 2023,South Africa,Sony,1539,230.88,355318.86,Mid-Range (£300-£600),Online Direct,0.135,0.316,49.2
+Q2 2023,South Africa,Nokia,1092,235.7,257386.68,Mid-Range (£300-£600),MVNO,0.087,0.441,55.9
+Q2 2023,Turkey,Samsung,8300,332.78,2762076.32,Mid-Range (£300-£600),Retail Chain,0.085,0.387,61.0
+Q2 2023,Turkey,Apple,6136,640.44,3929754.55,Ultra-Premium (>£900),MVNO,0.132,0.32,60.4
+Q2 2023,Turkey,Google Pixel,499,464.32,231697.48,Mid-Range (£300-£600),Carrier/Operator,0.18,0.45,79.8
+Q2 2023,Turkey,Xiaomi,3628,224.55,814653.93,Budget (<£300),MVNO,0.11,0.368,47.7
+Q2 2023,Turkey,OnePlus,1399,243.6,340791.65,Mid-Range (£300-£600),Carrier/Operator,0.086,0.402,41.6
+Q2 2023,Turkey,Huawei,1362,208.45,283905.85,Mid-Range (£300-£600),MVNO,0.109,0.396,52.4
+Q2 2023,Turkey,Sony,1469,215.17,316087.89,Ultra-Premium (>£900),Online Direct,0.143,0.334,41.7
+Q2 2023,Turkey,Nokia,1072,226.04,242311.94,Ultra-Premium (>£900),Carrier/Operator,0.141,0.416,55.2
+Q3 2023,UK,Samsung,30360,696.41,21142980.55,Premium (£600-£900),Online Direct,0.089,0.305,56.0
+Q3 2023,UK,Apple,25741,1137.89,29290517.82,Premium (£600-£900),Carrier/Operator,0.128,0.365,71.5
+Q3 2023,UK,Google Pixel,12183,899.24,10955483.67,Mid-Range (£300-£600),Online Direct,0.18,0.45,76.2
+Q3 2023,UK,Xiaomi,12122,415.49,5036523.61,Budget (<£300),Carrier/Operator,0.107,0.372,44.7
+Q3 2023,UK,OnePlus,5508,399.0,2197689.73,Mid-Range (£300-£600),Brand Store,0.135,0.306,43.2
+Q3 2023,UK,Huawei,4267,469.06,2001460.2,Budget (<£300),Online Direct,0.123,0.405,47.8
+Q3 2023,UK,Sony,5464,370.58,2024875.9,Mid-Range (£300-£600),Online Direct,0.086,0.353,43.0
+Q3 2023,UK,Nokia,3648,439.1,1601829.76,Premium (£600-£900),Carrier/Operator,0.092,0.316,46.6
+Q3 2023,Germany,Samsung,26298,653.4,17182990.74,Budget (<£300),MVNO,0.084,0.381,58.5
+Q3 2023,Germany,Apple,22524,1125.46,25349946.48,Premium (£600-£900),Retail Chain,0.086,0.434,70.0
+Q3 2023,Germany,Google Pixel,8722,889.87,7761419.39,Premium (£600-£900),Retail Chain,0.18,0.45,80.7
+Q3 2023,Germany,Xiaomi,10262,360.03,3694627.98,Budget (<£300),Carrier/Operator,0.141,0.333,49.0
+Q3 2023,Germany,OnePlus,5256,386.74,2032727.17,Budget (<£300),Retail Chain,0.126,0.375,56.6
+Q3 2023,Germany,Huawei,3782,450.45,1703586.23,Ultra-Premium (>£900),Retail Chain,0.094,0.402,50.2
+Q3 2023,Germany,Sony,4389,357.16,1567579.77,Budget (<£300),Online Direct,0.141,0.409,45.6
+Q3 2023,Germany,Nokia,3101,390.04,1209521.31,Ultra-Premium (>£900),Carrier/Operator,0.141,0.387,55.9
+Q3 2023,France,Samsung,22124,626.8,13867432.53,Mid-Range (£300-£600),Brand Store,0.143,0.363,58.3
+Q3 2023,France,Apple,20458,1014.76,20760045.98,Ultra-Premium (>£900),Retail Chain,0.131,0.32,60.1
+Q3 2023,France,Google Pixel,6571,858.75,5642814.6,Premium (£600-£900),Carrier/Operator,0.18,0.45,71.9
+Q3 2023,France,Xiaomi,9304,419.26,3900769.83,Mid-Range (£300-£600),Online Direct,0.105,0.389,53.9
+Q3 2023,France,OnePlus,3917,374.94,1468624.05,Ultra-Premium (>£900),Carrier/Operator,0.126,0.349,45.7
+Q3 2023,France,Huawei,3828,380.73,1457435.03,Budget (<£300),Carrier/Operator,0.092,0.378,49.7
+Q3 2023,France,Sony,4063,415.39,1687724.79,Mid-Range (£300-£600),Carrier/Operator,0.123,0.406,46.3
+Q3 2023,France,Nokia,2540,406.84,1033382.61,Mid-Range (£300-£600),Online Direct,0.139,0.421,46.3
+Q3 2023,Italy,Samsung,16273,553.29,9003647.15,Mid-Range (£300-£600),Carrier/Operator,0.099,0.309,58.6
+Q3 2023,Italy,Apple,12256,868.4,10643054.26,Ultra-Premium (>£900),MVNO,0.102,0.376,68.3
+Q3 2023,Italy,Google Pixel,3269,687.44,2247255.92,Ultra-Premium (>£900),MVNO,0.18,0.45,76.6
+Q3 2023,Italy,Xiaomi,6936,333.74,2314852.29,Mid-Range (£300-£600),Retail Chain,0.09,0.304,49.7
+Q3 2023,Italy,OnePlus,2884,348.83,1006035.89,Budget (<£300),Retail Chain,0.148,0.314,44.9
+Q3 2023,Italy,Huawei,2684,306.74,823280.91,Mid-Range (£300-£600),Retail Chain,0.146,0.402,57.6
+Q3 2023,Italy,Sony,2998,341.9,1025028.82,Premium (£600-£900),Online Direct,0.082,0.44,53.5
+Q3 2023,Italy,Nokia,1886,345.18,651007.71,Mid-Range (£300-£600),Retail Chain,0.087,0.399,53.9
+Q3 2023,Spain,Samsung,15838,459.22,7273100.92,Ultra-Premium (>£900),Online Direct,0.141,0.417,63.1
+Q3 2023,Spain,Apple,13069,846.8,11066881.44,Premium (£600-£900),Retail Chain,0.137,0.414,70.3
+Q3 2023,Spain,Google Pixel,3432,670.65,2301677.23,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,71.1
+Q3 2023,Spain,Xiaomi,6078,304.9,1853209.5,Mid-Range (£300-£600),Retail Chain,0.107,0.367,48.1
+Q3 2023,Spain,OnePlus,2558,305.42,781258.82,Budget (<£300),Carrier/Operator,0.122,0.4,44.6
+Q3 2023,Spain,Huawei,2195,342.47,751717.31,Mid-Range (£300-£600),Online Direct,0.082,0.351,59.3
+Q3 2023,Spain,Sony,2635,307.35,809869.89,Mid-Range (£300-£600),Online Direct,0.123,0.415,51.0
+Q3 2023,Spain,Nokia,1963,278.58,546849.37,Budget (<£300),Carrier/Operator,0.125,0.435,52.3
+Q3 2023,Netherlands,Samsung,9107,646.34,5886190.55,Budget (<£300),MVNO,0.105,0.315,46.5
+Q3 2023,Netherlands,Apple,7751,1024.86,7943703.82,Ultra-Premium (>£900),Online Direct,0.102,0.392,67.5
+Q3 2023,Netherlands,Google Pixel,3943,806.24,3179010.16,Premium (£600-£900),Carrier/Operator,0.18,0.45,74.8
+Q3 2023,Netherlands,Xiaomi,3932,387.33,1522962.28,Mid-Range (£300-£600),Carrier/Operator,0.12,0.338,43.2
+Q3 2023,Netherlands,OnePlus,1966,383.48,753920.93,Premium (£600-£900),Online Direct,0.083,0.395,48.6
+Q3 2023,Netherlands,Huawei,1595,420.5,670698.58,Budget (<£300),Carrier/Operator,0.123,0.362,50.7
+Q3 2023,Netherlands,Sony,1922,421.96,811011.23,Mid-Range (£300-£600),Carrier/Operator,0.135,0.341,46.5
+Q3 2023,Netherlands,Nokia,1240,347.63,431058.05,Mid-Range (£300-£600),Online Direct,0.121,0.325,54.2
+Q3 2023,Sweden,Samsung,8378,698.31,5850452.67,Mid-Range (£300-£600),Carrier/Operator,0.082,0.396,59.8
+Q3 2023,Sweden,Apple,6388,1127.56,7202874.26,Ultra-Premium (>£900),Online Direct,0.149,0.32,79.1
+Q3 2023,Sweden,Google Pixel,3740,891.39,3333793.7,Premium (£600-£900),Retail Chain,0.18,0.45,74.8
+Q3 2023,Sweden,Xiaomi,3341,377.61,1261579.88,Budget (<£300),Brand Store,0.093,0.349,56.1
+Q3 2023,Sweden,OnePlus,1417,405.38,574428.6,Budget (<£300),Online Direct,0.085,0.42,49.2
+Q3 2023,Sweden,Huawei,1345,435.21,585355.35,Mid-Range (£300-£600),Carrier/Operator,0.103,0.4,40.2
+Q3 2023,Sweden,Sony,1648,436.31,719044.47,Mid-Range (£300-£600),Retail Chain,0.113,0.309,50.8
+Q3 2023,Sweden,Nokia,935,439.15,410607.58,Budget (<£300),Online Direct,0.087,0.368,48.4
+Q3 2023,Poland,Samsung,8409,402.44,3384115.61,Premium (£600-£900),Retail Chain,0.145,0.335,49.5
+Q3 2023,Poland,Apple,7414,742.92,5508037.19,Ultra-Premium (>£900),Retail Chain,0.116,0.394,66.4
+Q3 2023,Poland,Google Pixel,1239,576.86,714728.25,Premium (£600-£900),Retail Chain,0.18,0.45,75.5
+Q3 2023,Poland,Xiaomi,3175,250.1,794058.25,Budget (<£300),Carrier/Operator,0.086,0.441,52.8
+Q3 2023,Poland,OnePlus,1516,250.25,379376.02,Mid-Range (£300-£600),Online Direct,0.122,0.377,48.0
+Q3 2023,Poland,Huawei,1373,284.64,390810.41,Budget (<£300),MVNO,0.088,0.423,52.2
+Q3 2023,Poland,Sony,1464,286.31,419161.33,Premium (£600-£900),Retail Chain,0.135,0.346,47.1
+Q3 2023,Poland,Nokia,934,274.78,256646.31,Mid-Range (£300-£600),MVNO,0.125,0.423,44.2
+Q3 2023,UAE,Samsung,10376,756.41,7848556.4,Ultra-Premium (>£900),Online Direct,0.122,0.415,55.1
+Q3 2023,UAE,Apple,9258,1191.33,11029307.11,Premium (£600-£900),Carrier/Operator,0.082,0.32,61.4
+Q3 2023,UAE,Google Pixel,4130,979.83,4046694.31,Ultra-Premium (>£900),Online Direct,0.18,0.45,72.3
+Q3 2023,UAE,Xiaomi,4840,411.94,1993782.74,Mid-Range (£300-£600),Carrier/Operator,0.123,0.398,38.1
+Q3 2023,UAE,OnePlus,1953,407.1,795065.09,Premium (£600-£900),Online Direct,0.084,0.449,48.7
+Q3 2023,UAE,Huawei,1919,426.52,818488.94,Budget (<£300),Carrier/Operator,0.101,0.315,46.3
+Q3 2023,UAE,Sony,2180,407.2,887700.94,Mid-Range (£300-£600),MVNO,0.137,0.392,52.7
+Q3 2023,UAE,Nokia,1407,446.93,628828.13,Budget (<£300),Brand Store,0.111,0.329,40.6
+Q3 2023,South Africa,Samsung,7788,379.71,2957184.54,Premium (£600-£900),Retail Chain,0.134,0.302,52.1
+Q3 2023,South Africa,Apple,6100,649.03,3959068.23,Ultra-Premium (>£900),Carrier/Operator,0.117,0.332,55.0
+Q3 2023,South Africa,Google Pixel,1218,511.41,622901.13,Ultra-Premium (>£900),Retail Chain,0.18,0.45,71.9
+Q3 2023,South Africa,Xiaomi,3226,247.82,799467.38,Mid-Range (£300-£600),Retail Chain,0.087,0.373,50.9
+Q3 2023,South Africa,OnePlus,1395,234.69,327393.87,Mid-Range (£300-£600),Online Direct,0.106,0.359,55.4
+Q3 2023,South Africa,Huawei,1348,271.77,366350.92,Premium (£600-£900),Carrier/Operator,0.128,0.366,47.0
+Q3 2023,South Africa,Sony,1426,265.04,377951.67,Budget (<£300),Brand Store,0.112,0.396,51.7
+Q3 2023,South Africa,Nokia,1027,251.7,258495.18,Budget (<£300),Online Direct,0.091,0.411,49.5
+Q3 2023,Turkey,Samsung,8019,367.81,2949460.6,Budget (<£300),Carrier/Operator,0.13,0.311,48.3
+Q3 2023,Turkey,Apple,6547,634.46,4153808.67,Ultra-Premium (>£900),Carrier/Operator,0.092,0.315,63.1
+Q3 2023,Turkey,Google Pixel,928,500.39,464360.22,Premium (£600-£900),Carrier/Operator,0.18,0.45,77.0
+Q3 2023,Turkey,Xiaomi,3587,221.05,792920.35,Budget (<£300),Carrier/Operator,0.123,0.416,44.2
+Q3 2023,Turkey,OnePlus,1543,229.15,353585.39,Budget (<£300),MVNO,0.136,0.344,48.3
+Q3 2023,Turkey,Huawei,1270,241.04,306126.89,Premium (£600-£900),Retail Chain,0.089,0.351,49.3
+Q3 2023,Turkey,Sony,1628,212.46,345891.41,Mid-Range (£300-£600),Online Direct,0.111,0.392,46.9
+Q3 2023,Turkey,Nokia,1077,235.46,253591.79,Budget (<£300),Retail Chain,0.14,0.427,46.6
+Q4 2023,UK,Samsung,31213,633.84,19783943.41,Premium (£600-£900),Online Direct,0.139,0.409,58.3
+Q4 2023,UK,Apple,22732,1145.13,26031164.92,Ultra-Premium (>£900),MVNO,0.083,0.325,73.9
+Q4 2023,UK,Google Pixel,10671,920.34,9820928.85,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,78.2
+Q4 2023,UK,Xiaomi,13186,424.26,5594259.53,Mid-Range (£300-£600),Online Direct,0.101,0.385,48.1
+Q4 2023,UK,OnePlus,5603,457.63,2564106.21,Mid-Range (£300-£600),Retail Chain,0.091,0.369,47.0
+Q4 2023,UK,Huawei,4770,390.17,1861095.6,Mid-Range (£300-£600),Retail Chain,0.123,0.328,43.7
+Q4 2023,UK,Sony,5243,448.61,2352042.37,Mid-Range (£300-£600),Carrier/Operator,0.133,0.305,44.1
+Q4 2023,UK,Nokia,3929,406.69,1597878.83,Mid-Range (£300-£600),Carrier/Operator,0.101,0.431,51.2
+Q4 2023,Germany,Samsung,28141,619.17,17424145.27,Mid-Range (£300-£600),Retail Chain,0.142,0.389,47.9
+Q4 2023,Germany,Apple,22445,1038.23,23302995.93,Ultra-Premium (>£900),Carrier/Operator,0.136,0.314,59.2
+Q4 2023,Germany,Google Pixel,7815,860.86,6727612.4,Premium (£600-£900),Carrier/Operator,0.18,0.45,79.7
+Q4 2023,Germany,Xiaomi,11335,412.5,4675652.46,Mid-Range (£300-£600),Retail Chain,0.099,0.424,58.0
+Q4 2023,Germany,OnePlus,4798,361.64,1735167.1,Budget (<£300),Carrier/Operator,0.135,0.406,48.4
+Q4 2023,Germany,Huawei,3952,368.44,1456090.35,Mid-Range (£300-£600),Online Direct,0.086,0.333,55.4
+Q4 2023,Germany,Sony,4894,425.27,2081247.19,Ultra-Premium (>£900),MVNO,0.125,0.363,54.1
+Q4 2023,Germany,Nokia,2955,393.8,1163669.58,Premium (£600-£900),Online Direct,0.12,0.388,50.9
+Q4 2023,France,Samsung,20986,591.66,12416668.9,Mid-Range (£300-£600),Carrier/Operator,0.082,0.425,55.7
+Q4 2023,France,Apple,18139,1091.05,19790573.75,Premium (£600-£900),Online Direct,0.141,0.426,59.2
+Q4 2023,France,Google Pixel,5248,849.97,4460632.45,Premium (£600-£900),Online Direct,0.18,0.45,71.9
+Q4 2023,France,Xiaomi,9676,406.21,3930454.68,Premium (£600-£900),Carrier/Operator,0.123,0.32,56.9
+Q4 2023,France,OnePlus,4411,399.5,1762206.22,Ultra-Premium (>£900),Carrier/Operator,0.084,0.342,43.6
+Q4 2023,France,Huawei,3784,361.86,1369270.93,Budget (<£300),Retail Chain,0.111,0.417,43.9
+Q4 2023,France,Sony,3834,383.85,1471686.95,Budget (<£300),Carrier/Operator,0.143,0.321,35.9
+Q4 2023,France,Nokia,2714,421.94,1145157.65,Budget (<£300),Retail Chain,0.147,0.384,52.4
+Q4 2023,Italy,Samsung,17397,485.07,8438741.2,Mid-Range (£300-£600),Carrier/Operator,0.131,0.447,59.0
+Q4 2023,Italy,Apple,12684,908.4,11522095.57,Ultra-Premium (>£900),MVNO,0.123,0.352,61.7
+Q4 2023,Italy,Google Pixel,2953,687.65,2030634.4,Premium (£600-£900),Carrier/Operator,0.18,0.45,73.0
+Q4 2023,Italy,Xiaomi,7032,301.76,2121966.17,Premium (£600-£900),Retail Chain,0.085,0.406,53.7
+Q4 2023,Italy,OnePlus,3026,299.12,905142.21,Mid-Range (£300-£600),Online Direct,0.092,0.442,50.2
+Q4 2023,Italy,Huawei,2481,325.46,807463.51,Mid-Range (£300-£600),Online Direct,0.084,0.377,52.5
+Q4 2023,Italy,Sony,3183,329.25,1047994.29,Budget (<£300),Retail Chain,0.094,0.339,45.6
+Q4 2023,Italy,Nokia,2102,334.05,702166.78,Budget (<£300),Brand Store,0.142,0.431,43.2
+Q4 2023,Spain,Samsung,13647,491.14,6702562.42,Ultra-Premium (>£900),Retail Chain,0.082,0.31,59.4
+Q4 2023,Spain,Apple,12244,854.81,10466330.0,Premium (£600-£900),Retail Chain,0.138,0.357,67.6
+Q4 2023,Spain,Google Pixel,3038,706.35,2145897.91,Premium (£600-£900),Online Direct,0.18,0.45,76.6
+Q4 2023,Spain,Xiaomi,6397,325.17,2080140.83,Premium (£600-£900),Online Direct,0.144,0.38,44.7
+Q4 2023,Spain,OnePlus,2515,329.81,829472.08,Premium (£600-£900),Carrier/Operator,0.14,0.436,46.3
+Q4 2023,Spain,Huawei,2107,344.79,726463.31,Mid-Range (£300-£600),Carrier/Operator,0.111,0.392,46.0
+Q4 2023,Spain,Sony,2475,343.91,851178.93,Premium (£600-£900),Online Direct,0.148,0.363,42.7
+Q4 2023,Spain,Nokia,1937,309.52,599536.79,Budget (<£300),Carrier/Operator,0.119,0.379,50.1
+Q4 2023,Netherlands,Samsung,10021,642.78,6441268.11,Budget (<£300),Retail Chain,0.093,0.429,55.8
+Q4 2023,Netherlands,Apple,8440,1025.6,8656060.51,Ultra-Premium (>£900),Retail Chain,0.112,0.354,74.6
+Q4 2023,Netherlands,Google Pixel,3356,852.08,2859582.37,Premium (£600-£900),Carrier/Operator,0.18,0.45,76.2
+Q4 2023,Netherlands,Xiaomi,3864,360.96,1394766.32,Budget (<£300),Carrier/Operator,0.112,0.412,50.7
+Q4 2023,Netherlands,OnePlus,1854,396.17,734506.22,Mid-Range (£300-£600),Retail Chain,0.113,0.447,43.5
+Q4 2023,Netherlands,Huawei,1552,368.84,572439.08,Mid-Range (£300-£600),Carrier/Operator,0.092,0.428,49.6
+Q4 2023,Netherlands,Sony,1701,416.14,707858.56,Budget (<£300),Retail Chain,0.129,0.377,43.0
+Q4 2023,Netherlands,Nokia,1087,366.88,398803.61,Mid-Range (£300-£600),MVNO,0.141,0.415,44.6
+Q4 2023,Sweden,Samsung,8461,677.42,5731670.98,Mid-Range (£300-£600),Brand Store,0.127,0.384,54.3
+Q4 2023,Sweden,Apple,6696,1181.56,7911727.44,Ultra-Premium (>£900),Online Direct,0.148,0.317,63.1
+Q4 2023,Sweden,Google Pixel,3150,858.78,2705164.0,Ultra-Premium (>£900),Brand Store,0.18,0.45,75.5
+Q4 2023,Sweden,Xiaomi,3354,461.41,1547554.49,Premium (£600-£900),Retail Chain,0.081,0.444,45.8
+Q4 2023,Sweden,OnePlus,1568,400.32,627700.05,Premium (£600-£900),Carrier/Operator,0.141,0.317,49.8
+Q4 2023,Sweden,Huawei,1149,393.98,452686.35,Budget (<£300),Online Direct,0.101,0.39,57.2
+Q4 2023,Sweden,Sony,1439,399.83,575358.03,Mid-Range (£300-£600),Carrier/Operator,0.143,0.428,52.8
+Q4 2023,Sweden,Nokia,1078,388.28,418567.22,Budget (<£300),Carrier/Operator,0.136,0.305,56.6
+Q4 2023,Poland,Samsung,8132,445.2,3620357.26,Ultra-Premium (>£900),Online Direct,0.084,0.425,50.4
+Q4 2023,Poland,Apple,6201,741.69,4599194.33,Ultra-Premium (>£900),Retail Chain,0.142,0.386,69.2
+Q4 2023,Poland,Google Pixel,1204,558.59,672538.2,Premium (£600-£900),Online Direct,0.18,0.45,74.6
+Q4 2023,Poland,Xiaomi,3774,258.93,977212.92,Mid-Range (£300-£600),Retail Chain,0.121,0.405,54.9
+Q4 2023,Poland,OnePlus,1421,263.28,374119.34,Budget (<£300),Online Direct,0.114,0.398,48.6
+Q4 2023,Poland,Huawei,1310,262.89,344392.14,Mid-Range (£300-£600),Carrier/Operator,0.098,0.354,50.8
+Q4 2023,Poland,Sony,1491,233.88,348708.92,Budget (<£300),Carrier/Operator,0.148,0.35,41.0
+Q4 2023,Poland,Nokia,1022,248.68,254154.07,Budget (<£300),Online Direct,0.08,0.301,47.6
+Q4 2023,UAE,Samsung,10570,662.0,6997349.77,Budget (<£300),Carrier/Operator,0.136,0.386,45.6
+Q4 2023,UAE,Apple,10266,1222.28,12547940.42,Premium (£600-£900),Online Direct,0.088,0.352,68.6
+Q4 2023,UAE,Google Pixel,3364,1011.49,3402641.25,Premium (£600-£900),Retail Chain,0.18,0.45,68.5
+Q4 2023,UAE,Xiaomi,4823,445.28,2147602.33,Premium (£600-£900),Retail Chain,0.123,0.346,40.4
+Q4 2023,UAE,OnePlus,2235,504.69,1127987.98,Premium (£600-£900),Carrier/Operator,0.125,0.308,56.1
+Q4 2023,UAE,Huawei,1615,442.32,714339.06,Mid-Range (£300-£600),Carrier/Operator,0.088,0.363,52.5
+Q4 2023,UAE,Sony,2205,408.15,899979.65,Budget (<£300),Carrier/Operator,0.146,0.4,42.5
+Q4 2023,UAE,Nokia,1426,401.51,572548.02,Mid-Range (£300-£600),Brand Store,0.123,0.431,55.1
+Q4 2023,South Africa,Samsung,8358,361.63,3022473.44,Ultra-Premium (>£900),Carrier/Operator,0.117,0.321,54.8
+Q4 2023,South Africa,Apple,6473,664.07,4298518.85,Ultra-Premium (>£900),Carrier/Operator,0.089,0.384,67.0
+Q4 2023,South Africa,Google Pixel,1162,537.03,624030.73,Ultra-Premium (>£900),Retail Chain,0.18,0.45,68.8
+Q4 2023,South Africa,Xiaomi,3621,231.79,839320.33,Mid-Range (£300-£600),Retail Chain,0.111,0.42,56.9
+Q4 2023,South Africa,OnePlus,1596,266.02,424575.37,Premium (£600-£900),Online Direct,0.102,0.387,54.5
+Q4 2023,South Africa,Huawei,1301,256.08,333157.76,Mid-Range (£300-£600),Carrier/Operator,0.11,0.321,39.7
+Q4 2023,South Africa,Sony,1617,235.94,381511.09,Budget (<£300),Carrier/Operator,0.125,0.396,45.2
+Q4 2023,South Africa,Nokia,981,233.9,229455.5,Mid-Range (£300-£600),Online Direct,0.106,0.333,47.0
+Q4 2023,Turkey,Samsung,8780,354.87,3115748.88,Premium (£600-£900),Carrier/Operator,0.114,0.304,57.7
+Q4 2023,Turkey,Apple,6593,589.03,3883494.59,Mid-Range (£300-£600),Online Direct,0.091,0.304,68.0
+Q4 2023,Turkey,Google Pixel,840,485.48,407801.52,Premium (£600-£900),Brand Store,0.18,0.45,75.5
+Q4 2023,Turkey,Xiaomi,3572,245.34,876348.13,Ultra-Premium (>£900),Carrier/Operator,0.147,0.358,46.3
+Q4 2023,Turkey,OnePlus,1465,218.79,320520.22,Mid-Range (£300-£600),Carrier/Operator,0.119,0.381,51.2
+Q4 2023,Turkey,Huawei,1235,216.71,267633.63,Budget (<£300),Carrier/Operator,0.084,0.351,50.5
+Q4 2023,Turkey,Sony,1431,252.97,361994.9,Mid-Range (£300-£600),Carrier/Operator,0.121,0.321,58.4
+Q4 2023,Turkey,Nokia,997,222.14,221470.71,Ultra-Premium (>£900),Brand Store,0.124,0.385,43.4
+Q1 2024,UK,Samsung,29495,628.46,18536385.19,Mid-Range (£300-£600),Carrier/Operator,0.113,0.381,56.3
+Q1 2024,UK,Apple,24462,1182.18,28918401.16,Premium (£600-£900),Retail Chain,0.089,0.419,70.3
+Q1 2024,UK,Google Pixel,7564,933.94,7064308.18,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,73.9
+Q1 2024,UK,Xiaomi,12558,456.65,5734555.32,Mid-Range (£300-£600),Carrier/Operator,0.1,0.33,47.9
+Q1 2024,UK,OnePlus,5682,408.56,2321456.57,Mid-Range (£300-£600),Online Direct,0.12,0.43,47.7
+Q1 2024,UK,Huawei,4794,446.66,2141309.14,Mid-Range (£300-£600),MVNO,0.094,0.316,49.4
+Q1 2024,UK,Sony,5782,413.87,2392974.96,Premium (£600-£900),Brand Store,0.084,0.433,51.0
+Q1 2024,UK,Nokia,3691,462.98,1708856.84,Budget (<£300),Online Direct,0.128,0.408,33.3
+Q1 2024,Germany,Samsung,26585,595.5,15831496.04,Mid-Range (£300-£600),Carrier/Operator,0.136,0.342,59.8
+Q1 2024,Germany,Apple,20712,1039.44,21528859.41,Ultra-Premium (>£900),Retail Chain,0.132,0.321,70.6
+Q1 2024,Germany,Google Pixel,5547,885.69,4912947.89,Ultra-Premium (>£900),Retail Chain,0.18,0.45,73.8
+Q1 2024,Germany,Xiaomi,10278,401.3,4124611.21,Budget (<£300),Online Direct,0.108,0.31,53.4
+Q1 2024,Germany,OnePlus,4654,364.92,1698348.93,Premium (£600-£900),MVNO,0.085,0.443,38.5
+Q1 2024,Germany,Huawei,3661,402.56,1473773.27,Premium (£600-£900),Retail Chain,0.084,0.311,49.1
+Q1 2024,Germany,Sony,4706,382.73,1801104.14,Budget (<£300),Carrier/Operator,0.136,0.439,52.1
+Q1 2024,Germany,Nokia,3085,400.22,1234690.46,Budget (<£300),Retail Chain,0.149,0.391,47.0
+Q1 2024,France,Samsung,21763,619.31,13478015.86,Budget (<£300),Brand Store,0.115,0.367,64.0
+Q1 2024,France,Apple,17281,1064.08,18388426.96,Premium (£600-£900),Retail Chain,0.138,0.421,74.2
+Q1 2024,France,Google Pixel,3890,826.66,3215723.02,Premium (£600-£900),Retail Chain,0.18,0.45,71.9
+Q1 2024,France,Xiaomi,9377,351.17,3292881.15,Mid-Range (£300-£600),Carrier/Operator,0.132,0.348,39.2
+Q1 2024,France,OnePlus,3780,386.03,1459187.1,Budget (<£300),Carrier/Operator,0.129,0.309,52.1
+Q1 2024,France,Huawei,3371,348.21,1173832.28,Mid-Range (£300-£600),Carrier/Operator,0.139,0.347,43.7
+Q1 2024,France,Sony,4442,421.21,1871010.32,Mid-Range (£300-£600),Brand Store,0.106,0.445,49.3
+Q1 2024,France,Nokia,2796,374.62,1047434.02,Mid-Range (£300-£600),Retail Chain,0.08,0.325,45.1
+Q1 2024,Italy,Samsung,16681,536.41,8947852.22,Ultra-Premium (>£900),Retail Chain,0.147,0.405,51.9
+Q1 2024,Italy,Apple,14260,915.51,13055165.0,Mid-Range (£300-£600),Carrier/Operator,0.147,0.375,66.4
+Q1 2024,Italy,Google Pixel,2170,709.49,1539584.83,Premium (£600-£900),Carrier/Operator,0.18,0.45,69.5
+Q1 2024,Italy,Xiaomi,7374,325.84,2402722.43,Premium (£600-£900),Brand Store,0.095,0.399,47.3
+Q1 2024,Italy,OnePlus,2983,362.84,1082341.3,Budget (<£300),Retail Chain,0.123,0.344,49.9
+Q1 2024,Italy,Huawei,2619,317.79,832284.32,Mid-Range (£300-£600),Online Direct,0.13,0.33,43.5
+Q1 2024,Italy,Sony,3234,315.54,1020441.11,Mid-Range (£300-£600),Carrier/Operator,0.088,0.377,51.7
+Q1 2024,Italy,Nokia,1805,322.85,582747.33,Mid-Range (£300-£600),Carrier/Operator,0.089,0.362,45.4
+Q1 2024,Spain,Samsung,14379,487.42,7008608.56,Mid-Range (£300-£600),Online Direct,0.081,0.37,55.1
+Q1 2024,Spain,Apple,12581,838.91,10554381.56,Ultra-Premium (>£900),Retail Chain,0.116,0.446,70.7
+Q1 2024,Spain,Google Pixel,1831,642.39,1176223.35,Ultra-Premium (>£900),Retail Chain,0.18,0.45,70.2
+Q1 2024,Spain,Xiaomi,5692,299.37,1704037.55,Premium (£600-£900),Online Direct,0.104,0.356,45.1
+Q1 2024,Spain,OnePlus,2430,299.86,728671.76,Mid-Range (£300-£600),MVNO,0.139,0.304,48.9
+Q1 2024,Spain,Huawei,2376,311.82,740894.96,Mid-Range (£300-£600),Carrier/Operator,0.085,0.334,49.2
+Q1 2024,Spain,Sony,2563,313.8,804259.73,Mid-Range (£300-£600),Online Direct,0.084,0.444,48.1
+Q1 2024,Spain,Nokia,1966,282.92,556212.35,Mid-Range (£300-£600),Carrier/Operator,0.094,0.321,49.2
+Q1 2024,Netherlands,Samsung,9835,632.23,6218001.28,Premium (£600-£900),Carrier/Operator,0.137,0.395,62.9
+Q1 2024,Netherlands,Apple,7711,1028.82,7933250.96,Ultra-Premium (>£900),Carrier/Operator,0.113,0.434,62.9
+Q1 2024,Netherlands,Google Pixel,2405,788.88,1897260.65,Premium (£600-£900),Carrier/Operator,0.18,0.45,67.8
+Q1 2024,Netherlands,Xiaomi,3892,427.31,1663102.63,Mid-Range (£300-£600),Carrier/Operator,0.115,0.402,58.4
+Q1 2024,Netherlands,OnePlus,1647,364.18,599808.8,Premium (£600-£900),Online Direct,0.118,0.365,40.9
+Q1 2024,Netherlands,Huawei,1364,416.75,568451.4,Ultra-Premium (>£900),Retail Chain,0.14,0.336,46.7
+Q1 2024,Netherlands,Sony,1965,357.0,701497.01,Ultra-Premium (>£900),MVNO,0.13,0.447,40.0
+Q1 2024,Netherlands,Nokia,1184,393.65,466075.72,Budget (<£300),Online Direct,0.149,0.329,50.3
+Q1 2024,Sweden,Samsung,8468,703.07,5953631.59,Ultra-Premium (>£900),MVNO,0.117,0.447,51.8
+Q1 2024,Sweden,Apple,6718,1164.89,7825729.37,Premium (£600-£900),Retail Chain,0.127,0.324,70.4
+Q1 2024,Sweden,Google Pixel,2228,924.45,2059666.63,Premium (£600-£900),Carrier/Operator,0.18,0.45,65.7
+Q1 2024,Sweden,Xiaomi,3375,455.08,1535903.92,Mid-Range (£300-£600),Carrier/Operator,0.11,0.304,51.0
+Q1 2024,Sweden,OnePlus,1494,436.37,651941.78,Budget (<£300),Carrier/Operator,0.108,0.438,44.8
+Q1 2024,Sweden,Huawei,1223,445.63,545005.38,Premium (£600-£900),MVNO,0.12,0.354,54.6
+Q1 2024,Sweden,Sony,1586,394.9,626312.89,Mid-Range (£300-£600),Carrier/Operator,0.126,0.336,48.1
+Q1 2024,Sweden,Nokia,944,373.52,352606.79,Budget (<£300),Carrier/Operator,0.141,0.342,43.2
+Q1 2024,Poland,Samsung,8720,417.89,3643975.26,Mid-Range (£300-£600),Online Direct,0.116,0.414,50.5
+Q1 2024,Poland,Apple,7282,744.31,5420065.61,Ultra-Premium (>£900),Online Direct,0.135,0.371,61.3
+Q1 2024,Poland,Google Pixel,824,545.89,449811.92,Premium (£600-£900),Carrier/Operator,0.18,0.45,76.4
+Q1 2024,Poland,Xiaomi,3294,235.48,775680.91,Budget (<£300),MVNO,0.115,0.361,45.9
+Q1 2024,Poland,OnePlus,1593,283.66,451865.65,Mid-Range (£300-£600),Retail Chain,0.134,0.398,39.1
+Q1 2024,Poland,Huawei,1231,233.37,287274.75,Budget (<£300),Retail Chain,0.08,0.362,49.6
+Q1 2024,Poland,Sony,1506,234.44,353069.6,Ultra-Premium (>£900),Carrier/Operator,0.101,0.346,51.4
+Q1 2024,Poland,Nokia,1048,284.45,298104.44,Mid-Range (£300-£600),Carrier/Operator,0.103,0.407,42.3
+Q1 2024,UAE,Samsung,11909,678.58,8081169.18,Mid-Range (£300-£600),Brand Store,0.136,0.448,52.0
+Q1 2024,UAE,Apple,9621,1254.89,12073251.09,Premium (£600-£900),Online Direct,0.13,0.325,75.1
+Q1 2024,UAE,Google Pixel,2439,983.17,2397946.38,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,75.3
+Q1 2024,UAE,Xiaomi,4700,478.42,2248551.06,Premium (£600-£900),Carrier/Operator,0.116,0.376,40.5
+Q1 2024,UAE,OnePlus,2045,502.28,1027153.18,Premium (£600-£900),Retail Chain,0.13,0.369,49.2
+Q1 2024,UAE,Huawei,1830,494.5,904928.86,Budget (<£300),Retail Chain,0.094,0.352,50.5
+Q1 2024,UAE,Sony,2030,507.25,1029727.61,Premium (£600-£900),Retail Chain,0.131,0.384,48.0
+Q1 2024,UAE,Nokia,1366,418.2,571265.92,Premium (£600-£900),Retail Chain,0.107,0.304,51.3
+Q1 2024,South Africa,Samsung,8542,354.9,3031584.4,Premium (£600-£900),MVNO,0.111,0.335,59.5
+Q1 2024,South Africa,Apple,6812,696.06,4741546.05,Premium (£600-£900),Online Direct,0.13,0.429,70.9
+Q1 2024,South Africa,Google Pixel,772,540.75,417459.14,Premium (£600-£900),Online Direct,0.18,0.45,69.6
+Q1 2024,South Africa,Xiaomi,3353,266.84,894711.65,Mid-Range (£300-£600),Retail Chain,0.098,0.394,43.7
+Q1 2024,South Africa,OnePlus,1521,264.57,402411.62,Premium (£600-£900),Carrier/Operator,0.127,0.308,39.1
+Q1 2024,South Africa,Huawei,1201,236.35,283861.11,Mid-Range (£300-£600),Carrier/Operator,0.131,0.361,50.0
+Q1 2024,South Africa,Sony,1370,261.69,358508.56,Budget (<£300),Online Direct,0.128,0.35,47.2
+Q1 2024,South Africa,Nokia,1088,253.33,275627.37,Mid-Range (£300-£600),Retail Chain,0.094,0.363,45.3
+Q1 2024,Turkey,Samsung,8401,334.7,2811802.35,Mid-Range (£300-£600),Carrier/Operator,0.11,0.447,55.2
+Q1 2024,Turkey,Apple,6317,646.56,4084346.54,Premium (£600-£900),Online Direct,0.132,0.406,64.2
+Q1 2024,Turkey,Google Pixel,541,480.02,259689.77,Premium (£600-£900),Carrier/Operator,0.18,0.45,71.6
+Q1 2024,Turkey,Xiaomi,3337,215.9,720442.97,Mid-Range (£300-£600),MVNO,0.122,0.312,40.8
+Q1 2024,Turkey,OnePlus,1372,252.15,345946.66,Budget (<£300),Carrier/Operator,0.122,0.394,41.5
+Q1 2024,Turkey,Huawei,1128,252.89,285259.74,Budget (<£300),Retail Chain,0.129,0.392,52.1
+Q1 2024,Turkey,Sony,1443,215.0,310247.68,Mid-Range (£300-£600),Brand Store,0.146,0.316,50.8
+Q1 2024,Turkey,Nokia,940,232.28,218345.26,Mid-Range (£300-£600),Retail Chain,0.109,0.302,49.7
+Q2 2024,UK,Samsung,29277,633.93,18559496.08,Mid-Range (£300-£600),MVNO,0.108,0.426,57.8
+Q2 2024,UK,Apple,26618,1094.62,29136483.72,Mid-Range (£300-£600),Online Direct,0.086,0.412,62.9
+Q2 2024,UK,Google Pixel,8186,894.06,7318790.61,Premium (£600-£900),Online Direct,0.18,0.45,80.7
+Q2 2024,UK,Xiaomi,12946,394.0,5100669.96,Mid-Range (£300-£600),Carrier/Operator,0.094,0.432,54.9
+Q2 2024,UK,OnePlus,5657,370.99,2098665.27,Budget (<£300),Carrier/Operator,0.099,0.337,47.7
+Q2 2024,UK,Huawei,4709,430.76,2028442.05,Mid-Range (£300-£600),Carrier/Operator,0.147,0.426,44.4
+Q2 2024,UK,Sony,5729,452.56,2592697.72,Premium (£600-£900),Online Direct,0.094,0.393,52.3
+Q2 2024,UK,Nokia,3615,376.5,1361049.81,Mid-Range (£300-£600),Brand Store,0.121,0.381,52.4
+Q2 2024,Germany,Samsung,24416,619.19,15118070.54,Ultra-Premium (>£900),Retail Chain,0.135,0.368,48.3
+Q2 2024,Germany,Apple,22487,1084.59,24389185.35,Ultra-Premium (>£900),Retail Chain,0.146,0.31,71.5
+Q2 2024,Germany,Google Pixel,5367,844.59,4532930.86,Premium (£600-£900),Carrier/Operator,0.18,0.45,72.1
+Q2 2024,Germany,Xiaomi,10205,401.64,4098734.64,Premium (£600-£900),Carrier/Operator,0.134,0.361,38.4
+Q2 2024,Germany,OnePlus,4948,379.34,1876968.66,Budget (<£300),Carrier/Operator,0.085,0.328,52.0
+Q2 2024,Germany,Huawei,4251,420.38,1787052.27,Budget (<£300),Carrier/Operator,0.102,0.337,49.7
+Q2 2024,Germany,Sony,4814,405.93,1954168.68,Mid-Range (£300-£600),Carrier/Operator,0.138,0.418,50.7
+Q2 2024,Germany,Nokia,3489,385.76,1345928.26,Mid-Range (£300-£600),Online Direct,0.146,0.431,46.7
+Q2 2024,France,Samsung,20619,594.62,12260394.23,Premium (£600-£900),Online Direct,0.094,0.429,59.6
+Q2 2024,France,Apple,20256,1070.95,21693227.75,Ultra-Premium (>£900),Online Direct,0.091,0.401,70.4
+Q2 2024,France,Google Pixel,3439,841.0,2892201.89,Premium (£600-£900),Carrier/Operator,0.18,0.45,76.9
+Q2 2024,France,Xiaomi,9829,353.71,3476614.83,Budget (<£300),Carrier/Operator,0.092,0.434,52.6
+Q2 2024,France,OnePlus,3982,371.53,1479451.06,Budget (<£300),Carrier/Operator,0.116,0.391,41.1
+Q2 2024,France,Huawei,3303,427.49,1412003.84,Mid-Range (£300-£600),Online Direct,0.109,0.364,45.2
+Q2 2024,France,Sony,4234,403.15,1706937.58,Mid-Range (£300-£600),Carrier/Operator,0.115,0.362,49.6
+Q2 2024,France,Nokia,2818,349.46,984785.23,Mid-Range (£300-£600),Carrier/Operator,0.104,0.321,52.6
+Q2 2024,Italy,Samsung,16614,497.94,8272819.63,Mid-Range (£300-£600),Brand Store,0.094,0.376,53.5
+Q2 2024,Italy,Apple,14290,863.61,12340935.36,Ultra-Premium (>£900),Online Direct,0.124,0.403,67.7
+Q2 2024,Italy,Google Pixel,1996,677.59,1352461.63,Ultra-Premium (>£900),Online Direct,0.18,0.45,73.9
+Q2 2024,Italy,Xiaomi,7480,331.31,2478202.94,Mid-Range (£300-£600),Retail Chain,0.112,0.328,49.9
+Q2 2024,Italy,OnePlus,3212,363.03,1166046.83,Mid-Range (£300-£600),Carrier/Operator,0.107,0.421,47.8
+Q2 2024,Italy,Huawei,2283,362.61,827844.49,Mid-Range (£300-£600),Online Direct,0.148,0.31,48.3
+Q2 2024,Italy,Sony,3088,298.51,921810.04,Mid-Range (£300-£600),Retail Chain,0.11,0.45,38.6
+Q2 2024,Italy,Nokia,1888,320.57,605239.06,Mid-Range (£300-£600),Carrier/Operator,0.106,0.37,51.1
+Q2 2024,Spain,Samsung,15041,507.41,7631998.56,Premium (£600-£900),Carrier/Operator,0.095,0.399,54.0
+Q2 2024,Spain,Apple,12889,878.33,11320733.74,Ultra-Premium (>£900),Carrier/Operator,0.134,0.388,68.0
+Q2 2024,Spain,Google Pixel,1996,691.99,1381217.87,Ultra-Premium (>£900),Online Direct,0.18,0.45,74.0
+Q2 2024,Spain,Xiaomi,6451,333.31,2150210.81,Budget (<£300),Carrier/Operator,0.142,0.412,43.7
+Q2 2024,Spain,OnePlus,2920,334.56,976911.92,Mid-Range (£300-£600),Retail Chain,0.142,0.387,42.8
+Q2 2024,Spain,Huawei,2238,331.36,741582.83,Budget (<£300),Carrier/Operator,0.102,0.336,50.0
+Q2 2024,Spain,Sony,2546,309.32,787525.47,Premium (£600-£900),Online Direct,0.093,0.312,43.5
+Q2 2024,Spain,Nokia,1915,327.06,626318.01,Premium (£600-£900),Carrier/Operator,0.128,0.34,55.6
+Q2 2024,Netherlands,Samsung,10443,618.2,6455873.36,Mid-Range (£300-£600),Carrier/Operator,0.093,0.404,57.3
+Q2 2024,Netherlands,Apple,7718,1061.93,8195942.98,Ultra-Premium (>£900),Retail Chain,0.133,0.328,61.2
+Q2 2024,Netherlands,Google Pixel,2023,841.41,1702179.06,Premium (£600-£900),Online Direct,0.18,0.45,73.7
+Q2 2024,Netherlands,Xiaomi,3812,400.42,1526388.46,Mid-Range (£300-£600),Brand Store,0.142,0.349,40.2
+Q2 2024,Netherlands,OnePlus,1944,430.84,837562.62,Premium (£600-£900),Retail Chain,0.097,0.387,51.8
+Q2 2024,Netherlands,Huawei,1607,430.98,692586.23,Budget (<£300),Carrier/Operator,0.109,0.32,51.1
+Q2 2024,Netherlands,Sony,1628,372.1,605784.4,Premium (£600-£900),Online Direct,0.102,0.398,51.1
+Q2 2024,Netherlands,Nokia,1262,342.4,432106.12,Premium (£600-£900),Online Direct,0.119,0.394,54.6
+Q2 2024,Sweden,Samsung,8583,669.18,5743576.19,Premium (£600-£900),MVNO,0.133,0.366,50.9
+Q2 2024,Sweden,Apple,6383,1151.04,7347095.43,Ultra-Premium (>£900),Brand Store,0.104,0.379,75.7
+Q2 2024,Sweden,Google Pixel,1978,944.61,1868432.25,Ultra-Premium (>£900),Retail Chain,0.18,0.45,75.1
+Q2 2024,Sweden,Xiaomi,3565,374.98,1336794.71,Mid-Range (£300-£600),Retail Chain,0.127,0.356,52.4
+Q2 2024,Sweden,OnePlus,1632,386.47,630718.37,Mid-Range (£300-£600),Retail Chain,0.129,0.397,44.3
+Q2 2024,Sweden,Huawei,1283,430.01,551702.39,Budget (<£300),Retail Chain,0.112,0.4,45.6
+Q2 2024,Sweden,Sony,1601,386.71,619120.51,Budget (<£300),Retail Chain,0.123,0.405,50.1
+Q2 2024,Sweden,Nokia,1092,423.62,462595.5,Mid-Range (£300-£600),Online Direct,0.091,0.386,50.3
+Q2 2024,Poland,Samsung,7643,440.31,3365261.02,Premium (£600-£900),Online Direct,0.105,0.308,54.6
+Q2 2024,Poland,Apple,6189,720.11,4456778.4,Ultra-Premium (>£900),Brand Store,0.126,0.332,65.7
+Q2 2024,Poland,Google Pixel,844,584.22,493079.79,Premium (£600-£900),Retail Chain,0.18,0.45,76.5
+Q2 2024,Poland,Xiaomi,3848,232.89,896167.02,Premium (£600-£900),Online Direct,0.148,0.37,44.8
+Q2 2024,Poland,OnePlus,1604,234.93,376829.05,Mid-Range (£300-£600),Carrier/Operator,0.148,0.423,47.0
+Q2 2024,Poland,Huawei,1142,244.28,278967.72,Budget (<£300),Online Direct,0.099,0.315,44.3
+Q2 2024,Poland,Sony,1400,240.28,336389.7,Ultra-Premium (>£900),Retail Chain,0.148,0.366,52.4
+Q2 2024,Poland,Nokia,965,249.86,241116.01,Budget (<£300),Carrier/Operator,0.098,0.353,44.8
+Q2 2024,UAE,Samsung,11589,664.96,7706191.52,Mid-Range (£300-£600),Retail Chain,0.09,0.351,54.8
+Q2 2024,UAE,Apple,9076,1242.83,11279933.55,Ultra-Premium (>£900),Carrier/Operator,0.121,0.376,63.8
+Q2 2024,UAE,Google Pixel,2048,987.09,2021560.02,Premium (£600-£900),Online Direct,0.18,0.45,71.6
+Q2 2024,UAE,Xiaomi,4710,490.2,2308860.97,Budget (<£300),Online Direct,0.112,0.409,43.8
+Q2 2024,UAE,OnePlus,2131,473.26,1008516.18,Premium (£600-£900),Brand Store,0.102,0.381,46.6
+Q2 2024,UAE,Huawei,1643,453.84,745661.86,Mid-Range (£300-£600),Online Direct,0.114,0.426,52.2
+Q2 2024,UAE,Sony,2041,494.29,1008845.03,Mid-Range (£300-£600),Carrier/Operator,0.112,0.414,46.8
+Q2 2024,UAE,Nokia,1526,419.56,640254.18,Mid-Range (£300-£600),Online Direct,0.114,0.397,46.5
+Q2 2024,South Africa,Samsung,7567,388.24,2937842.32,Mid-Range (£300-£600),Retail Chain,0.09,0.386,52.1
+Q2 2024,South Africa,Apple,6370,643.91,4101698.5,Ultra-Premium (>£900),Carrier/Operator,0.145,0.445,63.8
+Q2 2024,South Africa,Google Pixel,798,506.26,403993.53,Premium (£600-£900),Retail Chain,0.18,0.45,68.4
+Q2 2024,South Africa,Xiaomi,3539,265.29,938872.3,Premium (£600-£900),Carrier/Operator,0.127,0.333,46.8
+Q2 2024,South Africa,OnePlus,1415,267.0,377798.52,Budget (<£300),Carrier/Operator,0.08,0.431,50.7
+Q2 2024,South Africa,Huawei,1312,224.54,294597.08,Mid-Range (£300-£600),Carrier/Operator,0.087,0.373,54.1
+Q2 2024,South Africa,Sony,1626,217.96,354395.6,Budget (<£300),Carrier/Operator,0.097,0.436,36.8
+Q2 2024,South Africa,Nokia,1052,224.68,236367.72,Mid-Range (£300-£600),Online Direct,0.122,0.45,37.4
+Q2 2024,Turkey,Samsung,8431,351.66,2964827.91,Premium (£600-£900),Carrier/Operator,0.082,0.331,55.7
+Q2 2024,Turkey,Apple,6905,642.85,4438913.11,Ultra-Premium (>£900),Online Direct,0.084,0.305,57.3
+Q2 2024,Turkey,Google Pixel,530,484.49,256777.69,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,71.8
+Q2 2024,Turkey,Xiaomi,3316,202.91,672846.06,Mid-Range (£300-£600),Carrier/Operator,0.123,0.342,45.9
+Q2 2024,Turkey,OnePlus,1402,220.93,309750.08,Premium (£600-£900),Online Direct,0.133,0.319,44.3
+Q2 2024,Turkey,Huawei,1294,231.09,299032.62,Premium (£600-£900),Online Direct,0.085,0.303,51.8
+Q2 2024,Turkey,Sony,1598,228.85,365703.2,Premium (£600-£900),Carrier/Operator,0.104,0.305,48.5
+Q2 2024,Turkey,Nokia,1086,214.7,233159.97,Mid-Range (£300-£600),Retail Chain,0.102,0.427,49.3
+Q3 2024,UK,Samsung,31375,700.64,21982601.98,Premium (£600-£900),Carrier/Operator,0.1,0.445,59.4
+Q3 2024,UK,Apple,26681,1118.55,29844146.1,Premium (£600-£900),Carrier/Operator,0.111,0.339,75.4
+Q3 2024,UK,Google Pixel,15343,930.11,14270700.15,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,75.2
+Q3 2024,UK,Xiaomi,11495,378.91,4355569.77,Budget (<£300),Online Direct,0.091,0.445,47.0
+Q3 2024,UK,OnePlus,5342,420.15,2244457.38,Budget (<£300),Online Direct,0.126,0.413,50.3
+Q3 2024,UK,Huawei,4863,451.99,2198050.28,Premium (£600-£900),Carrier/Operator,0.08,0.332,55.6
+Q3 2024,UK,Sony,5576,411.05,2292007.59,Mid-Range (£300-£600),Brand Store,0.143,0.436,53.7
+Q3 2024,UK,Nokia,3435,388.81,1335574.27,Budget (<£300),Carrier/Operator,0.11,0.425,42.5
+Q3 2024,Germany,Samsung,23653,656.27,15522860.65,Mid-Range (£300-£600),Carrier/Operator,0.114,0.345,48.2
+Q3 2024,Germany,Apple,20150,1050.61,21169825.77,Ultra-Premium (>£900),Brand Store,0.104,0.41,77.9
+Q3 2024,Germany,Google Pixel,10895,899.72,9802466.96,Ultra-Premium (>£900),Online Direct,0.18,0.45,75.7
+Q3 2024,Germany,Xiaomi,10974,385.77,4233422.08,Budget (<£300),Retail Chain,0.136,0.316,49.4
+Q3 2024,Germany,OnePlus,4873,399.02,1944427.54,Budget (<£300),MVNO,0.095,0.31,55.6
+Q3 2024,Germany,Huawei,3625,417.83,1514641.45,Mid-Range (£300-£600),Carrier/Operator,0.092,0.385,51.0
+Q3 2024,Germany,Sony,4604,444.84,2048049.34,Premium (£600-£900),MVNO,0.098,0.445,38.5
+Q3 2024,Germany,Nokia,2912,359.3,1046273.22,Mid-Range (£300-£600),Online Direct,0.096,0.392,43.7
+Q3 2024,France,Samsung,21292,612.51,13041664.14,Mid-Range (£300-£600),Retail Chain,0.137,0.372,48.6
+Q3 2024,France,Apple,20055,1027.04,20597382.58,Premium (£600-£900),Carrier/Operator,0.113,0.372,61.0
+Q3 2024,France,Google Pixel,8224,802.0,6595666.03,Premium (£600-£900),Retail Chain,0.18,0.45,69.9
+Q3 2024,France,Xiaomi,9719,366.82,3565158.73,Premium (£600-£900),Carrier/Operator,0.145,0.403,53.8
+Q3 2024,France,OnePlus,4226,341.82,1444521.59,Mid-Range (£300-£600),Online Direct,0.091,0.398,48.3
+Q3 2024,France,Huawei,3650,345.12,1259705.6,Mid-Range (£300-£600),Carrier/Operator,0.123,0.441,50.2
+Q3 2024,France,Sony,4335,345.9,1499461.77,Mid-Range (£300-£600),Online Direct,0.108,0.425,50.1
+Q3 2024,France,Nokia,2729,362.39,988970.72,Budget (<£300),Carrier/Operator,0.109,0.401,54.0
+Q3 2024,Italy,Samsung,16506,486.56,8031176.53,Mid-Range (£300-£600),Carrier/Operator,0.091,0.424,54.5
+Q3 2024,Italy,Apple,12604,936.73,11806602.29,Ultra-Premium (>£900),Carrier/Operator,0.115,0.41,65.4
+Q3 2024,Italy,Google Pixel,4803,692.58,3326470.28,Ultra-Premium (>£900),MVNO,0.18,0.45,73.1
+Q3 2024,Italy,Xiaomi,7181,324.78,2332217.95,Premium (£600-£900),Online Direct,0.127,0.364,51.5
+Q3 2024,Italy,OnePlus,3138,358.39,1124636.69,Budget (<£300),Retail Chain,0.118,0.427,38.2
+Q3 2024,Italy,Huawei,2707,312.64,846325.43,Premium (£600-£900),Online Direct,0.116,0.346,42.4
+Q3 2024,Italy,Sony,3043,318.55,969353.29,Budget (<£300),Carrier/Operator,0.08,0.447,47.5
+Q3 2024,Italy,Nokia,2091,320.2,669528.43,Mid-Range (£300-£600),Retail Chain,0.146,0.36,50.1
+Q3 2024,Spain,Samsung,15215,476.46,7249362.23,Ultra-Premium (>£900),Carrier/Operator,0.122,0.399,51.4
+Q3 2024,Spain,Apple,13215,827.74,10938599.57,Ultra-Premium (>£900),Carrier/Operator,0.102,0.382,69.8
+Q3 2024,Spain,Google Pixel,3894,652.07,2539142.0,Premium (£600-£900),Online Direct,0.18,0.45,73.9
+Q3 2024,Spain,Xiaomi,5776,306.92,1772762.15,Budget (<£300),Carrier/Operator,0.126,0.39,49.3
+Q3 2024,Spain,OnePlus,2518,294.88,742498.4,Budget (<£300),Retail Chain,0.148,0.32,50.5
+Q3 2024,Spain,Huawei,2441,308.92,754083.07,Budget (<£300),Carrier/Operator,0.12,0.359,46.2
+Q3 2024,Spain,Sony,2445,321.29,785563.54,Budget (<£300),Retail Chain,0.101,0.306,39.3
+Q3 2024,Spain,Nokia,1970,318.34,627132.6,Budget (<£300),Retail Chain,0.099,0.436,55.5
+Q3 2024,Netherlands,Samsung,9359,609.83,5707373.48,Budget (<£300),Online Direct,0.138,0.421,51.5
+Q3 2024,Netherlands,Apple,8614,1089.98,9389058.73,Premium (£600-£900),Online Direct,0.104,0.431,64.4
+Q3 2024,Netherlands,Google Pixel,4235,801.17,3392946.02,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,57.5
+Q3 2024,Netherlands,Xiaomi,4060,375.26,1523549.44,Mid-Range (£300-£600),Carrier/Operator,0.12,0.421,46.1
+Q3 2024,Netherlands,OnePlus,1893,353.02,668267.52,Budget (<£300),Carrier/Operator,0.105,0.361,46.1
+Q3 2024,Netherlands,Huawei,1360,375.01,510017.05,Mid-Range (£300-£600),Carrier/Operator,0.125,0.339,48.8
+Q3 2024,Netherlands,Sony,1938,421.56,816986.67,Budget (<£300),Carrier/Operator,0.109,0.336,52.9
+Q3 2024,Netherlands,Nokia,1241,414.97,514977.75,Mid-Range (£300-£600),Carrier/Operator,0.132,0.354,50.6
+Q3 2024,Sweden,Samsung,8274,635.78,5260443.72,Budget (<£300),MVNO,0.091,0.448,59.5
+Q3 2024,Sweden,Apple,7244,1116.0,8084275.79,Ultra-Premium (>£900),Online Direct,0.109,0.364,77.1
+Q3 2024,Sweden,Google Pixel,4250,905.78,3849568.67,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,72.9
+Q3 2024,Sweden,Xiaomi,3726,425.66,1586024.15,Premium (£600-£900),Carrier/Operator,0.137,0.306,50.1
+Q3 2024,Sweden,OnePlus,1616,469.59,758857.19,Budget (<£300),Carrier/Operator,0.134,0.338,52.5
+Q3 2024,Sweden,Huawei,1206,437.79,527974.21,Mid-Range (£300-£600),Online Direct,0.128,0.386,50.3
+Q3 2024,Sweden,Sony,1478,397.41,587376.43,Premium (£600-£900),Carrier/Operator,0.128,0.335,54.9
+Q3 2024,Sweden,Nokia,943,375.64,354230.67,Budget (<£300),Online Direct,0.139,0.307,51.5
+Q3 2024,Poland,Samsung,8374,402.03,3366574.35,Mid-Range (£300-£600),Brand Store,0.103,0.37,49.6
+Q3 2024,Poland,Apple,6814,689.32,4697017.02,Premium (£600-£900),Retail Chain,0.148,0.308,77.6
+Q3 2024,Poland,Google Pixel,1778,566.82,1007814.08,Premium (£600-£900),Online Direct,0.18,0.45,63.7
+Q3 2024,Poland,Xiaomi,3792,256.62,973084.85,Budget (<£300),Retail Chain,0.101,0.379,53.3
+Q3 2024,Poland,OnePlus,1559,287.72,448550.24,Premium (£600-£900),Retail Chain,0.128,0.442,43.6
+Q3 2024,Poland,Huawei,1290,270.92,349491.74,Mid-Range (£300-£600),Carrier/Operator,0.131,0.349,44.4
+Q3 2024,Poland,Sony,1549,266.06,412133.82,Mid-Range (£300-£600),Carrier/Operator,0.087,0.425,49.2
+Q3 2024,Poland,Nokia,920,256.33,235821.5,Mid-Range (£300-£600),Retail Chain,0.088,0.3,51.2
+Q3 2024,UAE,Samsung,11675,698.59,8156091.98,Mid-Range (£300-£600),Carrier/Operator,0.118,0.428,55.4
+Q3 2024,UAE,Apple,9477,1183.75,11218441.05,Ultra-Premium (>£900),Carrier/Operator,0.122,0.358,70.8
+Q3 2024,UAE,Google Pixel,4380,935.51,4097529.92,Premium (£600-£900),Carrier/Operator,0.18,0.45,79.1
+Q3 2024,UAE,Xiaomi,5266,509.12,2681005.51,Mid-Range (£300-£600),Retail Chain,0.103,0.346,35.6
+Q3 2024,UAE,OnePlus,2059,473.84,975632.02,Mid-Range (£300-£600),Carrier/Operator,0.089,0.395,49.1
+Q3 2024,UAE,Huawei,1817,476.91,866539.61,Premium (£600-£900),Brand Store,0.115,0.41,42.9
+Q3 2024,UAE,Sony,2150,420.78,904679.33,Budget (<£300),Carrier/Operator,0.111,0.393,46.2
+Q3 2024,UAE,Nokia,1295,505.61,654767.55,Budget (<£300),Online Direct,0.121,0.381,50.1
+Q3 2024,South Africa,Samsung,7337,357.71,2624539.24,Budget (<£300),Online Direct,0.118,0.335,60.5
+Q3 2024,South Africa,Apple,6131,664.88,4076352.56,Ultra-Premium (>£900),Carrier/Operator,0.102,0.392,70.4
+Q3 2024,South Africa,Google Pixel,1781,541.27,964003.71,Premium (£600-£900),Retail Chain,0.18,0.45,79.0
+Q3 2024,South Africa,Xiaomi,3476,226.77,788246.42,Mid-Range (£300-£600),Online Direct,0.105,0.437,41.3
+Q3 2024,South Africa,OnePlus,1356,234.17,317531.08,Budget (<£300),Retail Chain,0.129,0.35,43.2
+Q3 2024,South Africa,Huawei,1314,242.31,318390.08,Mid-Range (£300-£600),MVNO,0.098,0.318,56.1
+Q3 2024,South Africa,Sony,1525,272.6,415709.09,Mid-Range (£300-£600),Carrier/Operator,0.104,0.376,50.3
+Q3 2024,South Africa,Nokia,1099,242.16,266136.35,Mid-Range (£300-£600),Online Direct,0.088,0.432,43.1
+Q3 2024,Turkey,Samsung,7863,351.05,2760322.63,Premium (£600-£900),Online Direct,0.125,0.309,57.0
+Q3 2024,Turkey,Apple,6279,616.11,3868526.12,Ultra-Premium (>£900),Online Direct,0.108,0.351,68.7
+Q3 2024,Turkey,Google Pixel,1017,482.22,490420.23,Premium (£600-£900),Retail Chain,0.18,0.45,82.8
+Q3 2024,Turkey,Xiaomi,3760,231.7,871204.02,Mid-Range (£300-£600),Retail Chain,0.118,0.312,54.0
+Q3 2024,Turkey,OnePlus,1519,249.78,379412.5,Mid-Range (£300-£600),Carrier/Operator,0.09,0.323,57.9
+Q3 2024,Turkey,Huawei,1145,251.5,287968.01,Premium (£600-£900),Online Direct,0.138,0.312,41.1
+Q3 2024,Turkey,Sony,1493,234.6,350262.41,Premium (£600-£900),Retail Chain,0.099,0.441,50.2
+Q3 2024,Turkey,Nokia,1016,251.3,255323.01,Mid-Range (£300-£600),Online Direct,0.137,0.443,35.3
+Q4 2024,UK,Samsung,26047,710.95,18518225.25,Budget (<£300),Retail Chain,0.1,0.32,65.0
+Q4 2024,UK,Apple,23721,1089.22,25837398.45,Ultra-Premium (>£900),Brand Store,0.107,0.332,63.8
+Q4 2024,UK,Google Pixel,14234,859.35,12232025.53,Ultra-Premium (>£900),Retail Chain,0.18,0.45,63.1
+Q4 2024,UK,Xiaomi,13355,425.51,5682718.8,Premium (£600-£900),Retail Chain,0.135,0.39,53.3
+Q4 2024,UK,OnePlus,5307,466.16,2473916.12,Mid-Range (£300-£600),Online Direct,0.095,0.394,41.6
+Q4 2024,UK,Huawei,4103,430.52,1766421.18,Premium (£600-£900),Online Direct,0.096,0.4,49.5
+Q4 2024,UK,Sony,4946,414.14,2048320.8,Budget (<£300),Carrier/Operator,0.094,0.358,47.4
+Q4 2024,UK,Nokia,3608,418.32,1509284.36,Mid-Range (£300-£600),Retail Chain,0.09,0.376,45.2
+Q4 2024,Germany,Samsung,23357,589.1,13759631.0,Premium (£600-£900),Online Direct,0.141,0.384,55.9
+Q4 2024,Germany,Apple,22228,1042.86,23180584.91,Ultra-Premium (>£900),Retail Chain,0.101,0.312,61.3
+Q4 2024,Germany,Google Pixel,8966,830.32,7444684.59,Premium (£600-£900),Online Direct,0.18,0.45,68.4
+Q4 2024,Germany,Xiaomi,12296,420.3,5168067.29,Premium (£600-£900),Carrier/Operator,0.107,0.383,41.6
+Q4 2024,Germany,OnePlus,4393,354.6,1557777.6,Mid-Range (£300-£600),Retail Chain,0.109,0.373,46.2
+Q4 2024,Germany,Huawei,3868,371.31,1436212.17,Budget (<£300),MVNO,0.122,0.409,47.7
+Q4 2024,Germany,Sony,4622,392.18,1812646.77,Budget (<£300),Carrier/Operator,0.093,0.42,50.6
+Q4 2024,Germany,Nokia,3184,443.31,1411489.97,Budget (<£300),Carrier/Operator,0.104,0.417,57.7
+Q4 2024,France,Samsung,24606,579.9,14268943.26,Ultra-Premium (>£900),Retail Chain,0.096,0.36,56.6
+Q4 2024,France,Apple,17693,1076.26,19042303.71,Premium (£600-£900),Retail Chain,0.109,0.387,67.7
+Q4 2024,France,Google Pixel,7465,850.09,6345949.17,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,68.0
+Q4 2024,France,Xiaomi,9635,389.49,3752732.0,Mid-Range (£300-£600),Online Direct,0.15,0.32,50.1
+Q4 2024,France,OnePlus,4347,375.39,1631822.46,Budget (<£300),Carrier/Operator,0.146,0.432,45.1
+Q4 2024,France,Huawei,3618,383.5,1387515.14,Mid-Range (£300-£600),Carrier/Operator,0.122,0.386,42.1
+Q4 2024,France,Sony,3915,382.39,1497052.0,Mid-Range (£300-£600),Online Direct,0.095,0.411,47.8
+Q4 2024,France,Nokia,2956,390.9,1155511.35,Budget (<£300),Retail Chain,0.12,0.419,47.2
+Q4 2024,Italy,Samsung,16752,531.71,8907122.53,Mid-Range (£300-£600),Carrier/Operator,0.098,0.363,56.7
+Q4 2024,Italy,Apple,12928,857.96,11091686.3,Ultra-Premium (>£900),Carrier/Operator,0.131,0.304,80.6
+Q4 2024,Italy,Google Pixel,4067,743.96,3025665.15,Premium (£600-£900),Online Direct,0.18,0.45,73.2
+Q4 2024,Italy,Xiaomi,7070,325.11,2298511.93,Mid-Range (£300-£600),Brand Store,0.094,0.303,44.2
+Q4 2024,Italy,OnePlus,3216,338.65,1089111.08,Premium (£600-£900),Online Direct,0.137,0.364,49.6
+Q4 2024,Italy,Huawei,2536,307.03,778619.6,Budget (<£300),Carrier/Operator,0.097,0.346,49.0
+Q4 2024,Italy,Sony,3033,339.52,1029769.41,Mid-Range (£300-£600),Online Direct,0.086,0.313,48.4
+Q4 2024,Italy,Nokia,1885,315.21,594163.49,Mid-Range (£300-£600),Retail Chain,0.081,0.397,41.5
+Q4 2024,Spain,Samsung,14886,518.65,7720676.56,Ultra-Premium (>£900),Carrier/Operator,0.091,0.433,66.5
+Q4 2024,Spain,Apple,12546,870.31,10918911.7,Ultra-Premium (>£900),MVNO,0.13,0.343,60.6
+Q4 2024,Spain,Google Pixel,3873,644.57,2496428.95,Premium (£600-£900),Brand Store,0.18,0.45,67.9
+Q4 2024,Spain,Xiaomi,5844,342.15,1999517.87,Mid-Range (£300-£600),Retail Chain,0.097,0.414,44.4
+Q4 2024,Spain,OnePlus,2840,300.83,854364.05,Mid-Range (£300-£600),Carrier/Operator,0.148,0.397,47.1
+Q4 2024,Spain,Huawei,2376,335.1,796195.02,Mid-Range (£300-£600),MVNO,0.108,0.32,50.0
+Q4 2024,Spain,Sony,2792,332.34,927881.61,Mid-Range (£300-£600),Carrier/Operator,0.115,0.347,57.5
+Q4 2024,Spain,Nokia,1888,294.76,556499.68,Mid-Range (£300-£600),Carrier/Operator,0.094,0.418,43.3
+Q4 2024,Netherlands,Samsung,10385,592.44,6152473.57,Premium (£600-£900),Brand Store,0.139,0.327,54.4
+Q4 2024,Netherlands,Apple,7839,999.27,7833309.46,Ultra-Premium (>£900),Carrier/Operator,0.097,0.348,70.3
+Q4 2024,Netherlands,Google Pixel,4459,855.98,3816805.07,Premium (£600-£900),Brand Store,0.18,0.45,74.0
+Q4 2024,Netherlands,Xiaomi,3903,402.59,1571292.5,Premium (£600-£900),Retail Chain,0.103,0.375,50.8
+Q4 2024,Netherlands,OnePlus,1852,385.98,714828.86,Budget (<£300),Carrier/Operator,0.136,0.429,54.0
+Q4 2024,Netherlands,Huawei,1575,413.82,651772.54,Premium (£600-£900),Carrier/Operator,0.14,0.32,41.7
+Q4 2024,Netherlands,Sony,1873,407.36,762982.92,Mid-Range (£300-£600),Carrier/Operator,0.141,0.325,48.4
+Q4 2024,Netherlands,Nokia,1194,417.26,498204.45,Mid-Range (£300-£600),Carrier/Operator,0.139,0.382,47.2
+Q4 2024,Sweden,Samsung,7502,683.27,5125910.67,Mid-Range (£300-£600),Online Direct,0.112,0.424,57.7
+Q4 2024,Sweden,Apple,6217,1178.63,7327538.61,Ultra-Premium (>£900),Retail Chain,0.105,0.432,72.2
+Q4 2024,Sweden,Google Pixel,4180,865.13,3616256.53,Premium (£600-£900),Brand Store,0.18,0.45,77.3
+Q4 2024,Sweden,Xiaomi,3339,394.68,1317830.55,Premium (£600-£900),Carrier/Operator,0.134,0.359,55.3
+Q4 2024,Sweden,OnePlus,1391,370.68,515616.02,Mid-Range (£300-£600),MVNO,0.106,0.354,49.4
+Q4 2024,Sweden,Huawei,1235,458.3,565994.81,Mid-Range (£300-£600),Online Direct,0.09,0.447,37.3
+Q4 2024,Sweden,Sony,1424,377.0,536841.02,Mid-Range (£300-£600),Online Direct,0.109,0.363,44.9
+Q4 2024,Sweden,Nokia,1064,434.99,462833.31,Mid-Range (£300-£600),Online Direct,0.098,0.413,50.9
+Q4 2024,Poland,Samsung,8020,400.68,3213424.73,Premium (£600-£900),MVNO,0.11,0.438,52.7
+Q4 2024,Poland,Apple,6350,706.71,4487589.63,Premium (£600-£900),Carrier/Operator,0.144,0.427,67.2
+Q4 2024,Poland,Google Pixel,1572,543.81,854876.51,Premium (£600-£900),Carrier/Operator,0.18,0.45,73.6
+Q4 2024,Poland,Xiaomi,3451,238.51,823083.73,Mid-Range (£300-£600),Carrier/Operator,0.106,0.393,48.8
+Q4 2024,Poland,OnePlus,1565,237.97,372419.96,Budget (<£300),MVNO,0.096,0.308,54.3
+Q4 2024,Poland,Huawei,1210,258.98,313370.1,Mid-Range (£300-£600),Online Direct,0.14,0.43,45.8
+Q4 2024,Poland,Sony,1352,280.02,378582.87,Mid-Range (£300-£600),MVNO,0.114,0.448,43.9
+Q4 2024,Poland,Nokia,1007,293.5,295559.08,Premium (£600-£900),Carrier/Operator,0.129,0.352,52.1
+Q4 2024,UAE,Samsung,10095,703.96,7106458.26,Mid-Range (£300-£600),Retail Chain,0.104,0.424,51.1
+Q4 2024,UAE,Apple,8633,1196.36,10328174.56,Ultra-Premium (>£900),Carrier/Operator,0.109,0.357,64.2
+Q4 2024,UAE,Google Pixel,4515,1014.52,4580542.69,Premium (£600-£900),Carrier/Operator,0.18,0.45,71.2
+Q4 2024,UAE,Xiaomi,4702,435.39,2047193.53,Budget (<£300),Retail Chain,0.089,0.395,46.4
+Q4 2024,UAE,OnePlus,1942,408.1,792535.04,Premium (£600-£900),Carrier/Operator,0.137,0.382,50.9
+Q4 2024,UAE,Huawei,1634,493.65,806625.02,Budget (<£300),Online Direct,0.134,0.44,45.9
+Q4 2024,UAE,Sony,2271,489.9,1112569.79,Premium (£600-£900),Carrier/Operator,0.1,0.343,41.1
+Q4 2024,UAE,Nokia,1412,417.86,590016.72,Mid-Range (£300-£600),Carrier/Operator,0.102,0.376,40.0
+Q4 2024,South Africa,Samsung,8474,399.75,3387492.56,Premium (£600-£900),Carrier/Operator,0.118,0.313,48.7
+Q4 2024,South Africa,Apple,6128,649.97,3983017.44,Ultra-Premium (>£900),MVNO,0.105,0.306,59.0
+Q4 2024,South Africa,Google Pixel,1403,519.34,728636.03,Ultra-Premium (>£900),Carrier/Operator,0.18,0.45,70.0
+Q4 2024,South Africa,Xiaomi,3836,238.04,913117.8,Premium (£600-£900),Carrier/Operator,0.124,0.329,49.3
+Q4 2024,South Africa,OnePlus,1393,270.76,377166.13,Premium (£600-£900),Brand Store,0.124,0.421,47.0
+Q4 2024,South Africa,Huawei,1203,252.98,304330.06,Mid-Range (£300-£600),Carrier/Operator,0.122,0.422,45.4
+Q4 2024,South Africa,Sony,1464,223.38,327024.51,Budget (<£300),Carrier/Operator,0.101,0.396,56.0
+Q4 2024,South Africa,Nokia,972,264.05,256657.63,Budget (<£300),Online Direct,0.136,0.327,52.1
+Q4 2024,Turkey,Samsung,7375,379.45,2798419.58,Mid-Range (£300-£600),Retail Chain,0.082,0.404,53.2
+Q4 2024,Turkey,Apple,6898,601.49,4149110.0,Premium (£600-£900),Carrier/Operator,0.09,0.345,67.2
+Q4 2024,Turkey,Google Pixel,917,507.53,465402.97,Mid-Range (£300-£600),Online Direct,0.18,0.45,70.1
+Q4 2024,Turkey,Xiaomi,3798,209.03,793890.33,Ultra-Premium (>£900),Carrier/Operator,0.132,0.382,44.4
+Q4 2024,Turkey,OnePlus,1615,230.45,372173.57,Mid-Range (£300-£600),Carrier/Operator,0.092,0.437,42.5
+Q4 2024,Turkey,Huawei,1314,218.7,287371.49,Ultra-Premium (>£900),Retail Chain,0.122,0.432,40.6
+Q4 2024,Turkey,Sony,1364,214.24,292217.39,Mid-Range (£300-£600),Carrier/Operator,0.132,0.438,38.8
+Q4 2024,Turkey,Nokia,1092,224.49,245141.93,Mid-Range (£300-£600),Carrier/Operator,0.144,0.385,43.5

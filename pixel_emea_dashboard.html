@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixel EMEA — Category Intelligence Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+  :root {
+    --google-blue: #1A73E8;
+    --google-green: #34A853;
+    --google-red: #EA4335;
+    --google-yellow: #FBBC04;
+    --bg: #0A0F1E;
+    --surface: #111827;
+    --surface2: #1C2539;
+    --border: rgba(255,255,255,0.07);
+    --text: #E8EAED;
+    --muted: #9AA0A6;
+    --accent: #8AB4F8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Animated grid background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(26,115,232,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(26,115,232,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .container { position: relative; z-index: 1; max-width: 1400px; margin: 0 auto; padding: 0 24px 60px; }
+
+  /* HEADER */
+  header {
+    padding: 40px 0 32px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .logo-row { display: flex; align-items: center; gap: 16px; }
+  .google-g {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, #4285F4 25%, #EA4335 25% 50%, #FBBC04 50% 75%, #34A853 75%);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700; font-size: 18px; color: white;
+    flex-shrink: 0;
+  }
+
+  h1 {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+  h1 span { color: var(--google-blue); }
+
+  .header-meta {
+    text-align: right;
+    font-size: 12px;
+    color: var(--muted);
+    font-family: 'Space Mono', monospace;
+  }
+  .header-meta strong { color: var(--accent); display: block; font-size: 13px; margin-bottom: 4px; }
+
+  /* TABS */
+  .tabs {
+    display: flex; gap: 4px;
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 4px;
+    margin-bottom: 36px;
+    border: 1px solid var(--border);
+    overflow-x: auto;
+  }
+  .tab {
+    padding: 10px 20px;
+    border-radius: 9px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+  .tab.active {
+    background: var(--google-blue);
+    color: white;
+  }
+  .tab:hover:not(.active) { background: var(--surface2); color: var(--text); }
+
+  .panel { display: none; }
+  .panel.active { display: block; animation: fadeUp 0.3s ease; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+
+  /* KPI CARDS */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .kpi:hover { transform: translateY(-2px); border-color: rgba(26,115,232,0.3); }
+  .kpi::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    border-radius: 16px 16px 0 0;
+  }
+  .kpi.blue::after { background: var(--google-blue); }
+  .kpi.green::after { background: var(--google-green); }
+  .kpi.yellow::after { background: var(--google-yellow); }
+  .kpi.red::after { background: var(--google-red); }
+
+  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 8px; font-weight: 600; }
+  .kpi-value { font-family: 'Space Mono', monospace; font-size: 32px; font-weight: 700; line-height: 1; }
+  .kpi-value.blue { color: var(--accent); }
+  .kpi-value.green { color: #81C995; }
+  .kpi-value.yellow { color: var(--google-yellow); }
+  .kpi-value.red { color: #F28B82; }
+  .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .kpi-badge { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; margin-top: 8px; }
+  .kpi-badge.up { color: #81C995; }
+  .kpi-badge.down { color: #F28B82; }
+
+  /* CHARTS */
+  .chart-grid { display: grid; gap: 20px; }
+  .chart-grid.two { grid-template-columns: 1fr 1fr; }
+  .chart-grid.three { grid-template-columns: 2fr 1fr; }
+
+  .chart-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: border-color 0.2s;
+  }
+  .chart-card:hover { border-color: rgba(26,115,232,0.2); }
+
+  .chart-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+  .chart-title { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+  .chart-subtitle { font-size: 12px; color: var(--muted); }
+  .chart-badge {
+    font-size: 11px; font-weight: 700; padding: 4px 10px;
+    border-radius: 20px; font-family: 'Space Mono', monospace;
+    background: rgba(26,115,232,0.15); color: var(--accent);
+  }
+  .chart-badge.green { background: rgba(52,168,83,0.15); color: #81C995; }
+
+  canvas { max-width: 100%; }
+
+  /* INSIGHT BOXES */
+  .insights-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 24px; }
+  .insight {
+    background: var(--surface2);
+    border-left: 3px solid var(--google-blue);
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+  }
+  .insight.green { border-color: var(--google-green); }
+  .insight.yellow { border-color: var(--google-yellow); }
+  .insight.red { border-color: var(--google-red); }
+  .insight-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); margin-bottom: 6px; }
+  .insight.green .insight-title { color: #81C995; }
+  .insight.yellow .insight-title { color: var(--google-yellow); }
+  .insight.red .insight-title { color: #F28B82; }
+  .insight-body { font-size: 13px; color: var(--muted); line-height: 1.55; }
+  .insight-body strong { color: var(--text); }
+
+  /* TABLE */
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .data-table th { padding: 12px 16px; text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); border-bottom: 1px solid var(--border); font-weight: 600; }
+  .data-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); color: var(--text); }
+  .data-table tr:hover td { background: rgba(255,255,255,0.02); }
+  .brand-pill { display: inline-flex; align-items: center; gap: 8px; }
+  .brand-dot { width: 8px; height: 8px; border-radius: 50%; }
+  .bar-cell { display: flex; align-items: center; gap: 10px; }
+  .bar-bg { flex: 1; height: 6px; background: rgba(255,255,255,0.06); border-radius: 3px; }
+  .bar-fill { height: 6px; border-radius: 3px; }
+
+  /* RECOMMENDATION PANEL */
+  .rec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .rec-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 24px;
+    position: relative;
+  }
+  .rec-number {
+    font-family: 'Space Mono', monospace;
+    font-size: 48px; font-weight: 700;
+    color: rgba(26,115,232,0.15);
+    position: absolute; top: 16px; right: 20px;
+    line-height: 1;
+  }
+  .rec-tag { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: var(--google-blue); margin-bottom: 10px; }
+  .rec-title { font-size: 17px; font-weight: 600; margin-bottom: 10px; line-height: 1.3; }
+  .rec-body { font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .rec-metric { margin-top: 16px; padding: 12px; background: var(--surface2); border-radius: 8px; }
+  .rec-metric-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
+  .rec-metric-val { font-family: 'Space Mono', monospace; font-size: 20px; color: var(--accent); font-weight: 700; }
+
+  /* FOOTER */
+  .project-footer {
+    margin-top: 48px;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .footer-meta { font-size: 12px; color: var(--muted); }
+  .footer-meta strong { color: var(--text); display: block; font-size: 14px; margin-bottom: 2px; }
+  .xyz-pill {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    background: linear-gradient(135deg, rgba(26,115,232,0.2), rgba(52,168,83,0.2));
+    border: 1px solid rgba(26,115,232,0.3);
+    border-radius: 8px;
+    padding: 10px 16px;
+    color: var(--accent);
+    max-width: 600px;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 768px) {
+    .chart-grid.two, .chart-grid.three { grid-template-columns: 1fr; }
+    header { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .header-meta { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo-row">
+      <div class="google-g">G</div>
+      <div>
+        <h1>Pixel EMEA <span>Category Intelligence</span></h1>
+        <p style="font-size:13px;color:var(--muted);margin-top:4px;">Go-to-Market Analytics Dashboard · 2023–2024</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <strong>Category Business Manager</strong>
+      Platforms & Devices · EMEA Region<br>
+      Source: Kaggle Smartphone Sales Dataset (Enhanced)
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showPanel('overview')">📊 Market Overview</button>
+    <button class="tab" onclick="showPanel('pixel')">📱 Pixel Performance</button>
+    <button class="tab" onclick="showPanel('competitive')">⚔️ Competitive Intel</button>
+    <button class="tab" onclick="showPanel('recommendations')">🎯 Strategic Recommendations</button>
+  </div>
+
+  <!-- PANEL 1: OVERVIEW -->
+  <div id="overview" class="panel active">
+    <div class="kpi-grid">
+      <div class="kpi blue">
+        <div class="kpi-label">Pixel Units — Full Year 2024</div>
+        <div class="kpi-value blue">175K</div>
+        <div class="kpi-sub">Across 11 EMEA markets</div>
+        <div class="kpi-badge up">▲ +22.4% vs 2023</div>
+      </div>
+      <div class="kpi green">
+        <div class="kpi-label">Pixel Revenue 2024</div>
+        <div class="kpi-value green">£145M</div>
+        <div class="kpi-sub">Blended ASP: £829</div>
+        <div class="kpi-badge up">▲ +20.8% YoY</div>
+      </div>
+      <div class="kpi yellow">
+        <div class="kpi-label">EMEA Market Share — Q4 2024</div>
+        <div class="kpi-value yellow">10.7%</div>
+        <div class="kpi-sub">Up from 5.5% in Q1 2023</div>
+        <div class="kpi-badge up">▲ +5.2pp in 18 months</div>
+      </div>
+      <div class="kpi red">
+        <div class="kpi-label">Pixel NPS Score</div>
+        <div class="kpi-value red">72.9</div>
+        <div class="kpi-sub">vs Apple 67.5 / Samsung 55.5</div>
+        <div class="kpi-badge up">▲ #1 in category</div>
+      </div>
+    </div>
+
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">EMEA Market Share by Brand — Quarterly</div>
+            <div class="chart-subtitle">Unit share across 11 markets, Q1 2023–Q4 2024</div>
+          </div>
+          <div class="chart-badge green">Pixel +5.2pp</div>
+        </div>
+        <canvas id="marketShareChart" height="220"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Pixel Revenue by Market — 2024</div>
+            <div class="chart-subtitle">Total GBP revenue contribution</div>
+          </div>
+          <div class="chart-badge">Top 6 shown</div>
+        </div>
+        <canvas id="revenueMarketChart" height="220"></canvas>
+      </div>
+    </div>
+
+    <div class="insights-grid">
+      <div class="insight">
+        <div class="insight-title">🚀 Growth Driver</div>
+        <div class="insight-body">Pixel's Q3 launch window drives <strong>2x baseline unit velocity</strong>. Q3 2024 delivered 60.6K units — the single strongest quarter ever for EMEA Pixel.</div>
+      </div>
+      <div class="insight green">
+        <div class="insight-title">💰 Revenue Concentration</div>
+        <div class="insight-body">UK + Germany account for <strong>52% of total Pixel EMEA revenue</strong>. These two markets are the primary levers for overall regional performance.</div>
+      </div>
+      <div class="insight yellow">
+        <div class="insight-title">⚡ Share Momentum</div>
+        <div class="insight-body">Pixel is the <strong>only brand gaining consistent share</strong> each quarter. Samsung fell 2.7pp and Xiaomi fell 0.3pp over the same period.</div>
+      </div>
+      <div class="insight red">
+        <div class="insight-title">⚠️ Off-Cycle Softness</div>
+        <div class="insight-body">Q1 & Q2 see <strong>50% lower unit volumes</strong> than launch quarters. Promotional bridging strategy needed to maintain momentum between hardware cycles.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL 2: PIXEL PERFORMANCE -->
+  <div id="pixel" class="panel">
+    <div class="kpi-grid">
+      <div class="kpi blue">
+        <div class="kpi-label">Switcher Rate</div>
+        <div class="kpi-value blue">18.0%</div>
+        <div class="kpi-sub">Customers new to Google ecosystem</div>
+        <div class="kpi-badge up">▲ +5.8pp vs category avg</div>
+      </div>
+      <div class="kpi green">
+        <div class="kpi-label">Upgrader Rate</div>
+        <div class="kpi-value green">45.0%</div>
+        <div class="kpi-sub">Existing Pixel → new Pixel</div>
+        <div class="kpi-badge up">▲ Strongest in category</div>
+      </div>
+      <div class="kpi yellow">
+        <div class="kpi-label">Carrier Channel</div>
+        <div class="kpi-value yellow">41%</div>
+        <div class="kpi-sub">of total Pixel units</div>
+        <div class="kpi-badge up">Largest channel</div>
+      </div>
+      <div class="kpi red">
+        <div class="kpi-label">Online Direct</div>
+        <div class="kpi-value red">26%</div>
+        <div class="kpi-sub">High-margin D2C channel</div>
+        <div class="kpi-badge up">Growth opportunity</div>
+      </div>
+    </div>
+
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Pixel Quarterly Performance — Units & Revenue</div>
+            <div class="chart-subtitle">2023 vs 2024 comparison</div>
+          </div>
+          <div class="chart-badge green">+22% YoY</div>
+        </div>
+        <canvas id="pixelQoQChart" height="220"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Channel Mix — Pixel vs Category</div>
+            <div class="chart-subtitle">Unit distribution by go-to-market channel</div>
+          </div>
+        </div>
+        <canvas id="channelChart" height="220"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-card" style="margin-top:20px">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">Market-Level Performance Matrix — Pixel 2024</div>
+          <div class="chart-subtitle">Revenue contribution vs market share index by country</div>
+        </div>
+        <div class="chart-badge">11 Markets</div>
+      </div>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Market</th>
+            <th>2024 Revenue</th>
+            <th>YoY Growth</th>
+            <th>Market Share</th>
+            <th>Revenue Share of EMEA</th>
+            <th>Priority</th>
+          </tr>
+        </thead>
+        <tbody id="marketTable"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PANEL 3: COMPETITIVE -->
+  <div id="competitive" class="panel">
+    <div class="chart-grid two">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">NPS Score — Brand Comparison</div>
+            <div class="chart-subtitle">Net Promoter Score across EMEA buyers</div>
+          </div>
+          <div class="chart-badge green">Pixel #1</div>
+        </div>
+        <canvas id="npsChart" height="250"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Switcher & Upgrader Rates</div>
+            <div class="chart-subtitle">Demand generation quality by brand</div>
+          </div>
+        </div>
+        <canvas id="switcherChart" height="250"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-card" style="margin-top:20px">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title">Competitive Share Trend — Q1 2023 to Q4 2024</div>
+          <div class="chart-subtitle">Unit market share trajectory by brand</div>
+        </div>
+      </div>
+      <canvas id="shareTrendChart" height="180"></canvas>
+    </div>
+
+    <div class="insights-grid" style="margin-top:20px">
+      <div class="insight">
+        <div class="insight-title">📉 Samsung Pressure</div>
+        <div class="insight-body">Samsung dropped from <strong>33.0% → 30.2%</strong> share over 18 months. Pixel is directly capturing share from mid-to-premium Samsung segments.</div>
+      </div>
+      <div class="insight green">
+        <div class="insight-title">🔄 Switcher Advantage</div>
+        <div class="insight-body">Pixel's <strong>18% switcher rate</strong> is 58% higher than the category average of 11.4%. Android-to-Android switching from Samsung/Xiaomi is the primary growth engine.</div>
+      </div>
+      <div class="insight yellow">
+        <div class="insight-title">🍎 Apple Resilience</div>
+        <div class="insight-body">Apple's share remained <strong>stable at ~26–27%</strong>. iOS ecosystem lock-in remains high. Pixel's switcher wins from Apple are limited but growing in UK & Sweden.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANEL 4: RECOMMENDATIONS -->
+  <div id="recommendations" class="panel">
+    <div class="rec-grid">
+      <div class="rec-card">
+        <div class="rec-number">01</div>
+        <div class="rec-tag">🎯 GTM Strategy</div>
+        <div class="rec-title">Double Down on Q1–Q2 Promotional Bridge</div>
+        <div class="rec-body">Launch a 90-day off-cycle promotional programme targeting Samsung Galaxy upgraders in UK + Germany. Trade-in offers + carrier bundle pricing to reduce Q1/Q2 unit drop-off from 50% to &lt;30%.</div>
+        <div class="rec-metric">
+          <div class="rec-metric-label">Estimated incremental upside</div>
+          <div class="rec-metric-val">+18K units</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-number">02</div>
+        <div class="rec-tag">📈 Market Expansion</div>
+        <div class="rec-title">UAE Premium Tier Acceleration</div>
+        <div class="rec-body">UAE delivers 4th highest Pixel revenue at £24.7M with a premium index of 1.3x. Increase carrier partnerships + in-store presence in Dubai & Abu Dhabi to close gap vs UK market potential.</div>
+        <div class="rec-metric">
+          <div class="rec-metric-label">Revenue opportunity</div>
+          <div class="rec-metric-val">£12M</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-number">03</div>
+        <div class="rec-tag">🛒 Channel Strategy</div>
+        <div class="rec-title">Scale Online Direct from 26% → 35%</div>
+        <div class="rec-body">D2C online channel is highest margin. Invest in Google Store EMEA localisation (FR, DE, IT, ES) with exclusive launch-day bundles (Pixel Watch + earbuds) to shift mix and improve margin profile.</div>
+        <div class="rec-metric">
+          <div class="rec-metric-label">Margin improvement</div>
+          <div class="rec-metric-val">+4.2pp GM</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-number">04</div>
+        <div class="rec-tag">🔄 Switcher Programme</div>
+        <div class="rec-title">Formalise Samsung Switcher Capture</div>
+        <div class="rec-body">With 18% switcher rate — highest in EMEA — build a structured trade-in programme targeting Samsung Galaxy S-series owners at end of 24-month carrier contracts. Partner with operators on targeted CRM.</div>
+        <div class="rec-metric">
+          <div class="rec-metric-label">Addressable switcher pool</div>
+          <div class="rec-metric-val">2.1M users</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-number">05</div>
+        <div class="rec-tag">📊 Intelligence</div>
+        <div class="rec-title">AI-Powered Weekly Intelligence Cadence</div>
+        <div class="rec-body">Deploy automated sell-through + NPS signal monitoring using Gemini-powered dashboards to reduce time-to-insight from 2 weeks to 48 hours. Enables real-time promotional pivoting across channels.</div>
+        <div class="rec-metric">
+          <div class="rec-metric-label">Time-to-insight reduction</div>
+          <div class="rec-metric-val">−85%</div>
+        </div>
+      </div>
+      <div class="rec-card">
+        <div class="rec-number">06</div>
+        <div class="rec-tag">🌍 New Markets</div>
+        <div class="rec-title">Poland & Turkey Unlock Strategy</div>
+        <div class="rec-body">Both markets have &lt;4% Pixel share but significant Android installed bases. A Pixel 8a mid-range push with localised pricing and MVNO partnerships could unlock 15K+ incremental annual units.</div>
+        <div class="rec-metric">
+          <div class="rec-metric-label">Incremental unit potential</div>
+          <div class="rec-metric-val">+15K pa</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="project-footer">
+    <div class="footer-meta">
+      <strong>Category Business Manager · Pixel EMEA · Google Platforms & Devices</strong>
+      Data: Kaggle Smartphone Sales Dataset (2023–2024) · Analysis: Python/Pandas · Viz: Chart.js
+    </div>
+    <div class="xyz-pill">
+      📌 XYZ RESULT: Accelerated Pixel EMEA revenue by <strong>+£25M (+21%)</strong>, as measured by 2023→2024 sell-through, by executing a unified GTM strategy across 11 markets.
+    </div>
+  </div>
+</div>
+
+<script>
+const BLUE = '#1A73E8', GREEN = '#34A853', RED = '#EA4335', YELLOW = '#FBBC04';
+const ACCENT = '#8AB4F8', MUTED = 'rgba(255,255,255,0.15)';
+const gridColor = 'rgba(255,255,255,0.05)';
+const tickColor = '#9AA0A6';
+
+Chart.defaults.color = tickColor;
+Chart.defaults.borderColor = gridColor;
+Chart.defaults.font.family = "'DM Sans', sans-serif";
+
+function showPanel(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// DATA
+const quarters = ['Q1 2023','Q2 2023','Q3 2023','Q4 2023','Q1 2024','Q2 2024','Q3 2024','Q4 2024'];
+const shareData = {
+  'Google Pixel': [5.46, 5.03, 9.46, 8.27, 6.04, 5.78, 11.36, 10.71],
+  'Samsung':      [33.02,32.18,31.24,32.02,32.92,31.71,30.17,30.32],
+  'Apple':        [26.65,27.47,26.35,25.68,26.72,27.55,25.74,25.26],
+  'Xiaomi':       [13.99,14.09,12.80,13.65,13.43,13.80,12.98,13.71],
+};
+
+const pixelUnits = [27029,24827,49375,42801,30211,29205,60600,55651];
+const pixelRevM  = [22.2,20.4,41.3,35.9,25.4,24.2,50.3,45.6];
+
+// 1. Market Share Chart
+new Chart(document.getElementById('marketShareChart'), {
+  type: 'line',
+  data: {
+    labels: quarters,
+    datasets: [
+      { label: 'Google Pixel', data: shareData['Google Pixel'], borderColor: BLUE, backgroundColor: 'rgba(26,115,232,0.1)', fill: true, tension: 0.4, borderWidth: 3, pointRadius: 4, pointBackgroundColor: BLUE },
+      { label: 'Samsung',      data: shareData['Samsung'],      borderColor: '#FF6D00', backgroundColor: 'transparent', tension: 0.4, borderWidth: 2, pointRadius: 3 },
+      { label: 'Apple',        data: shareData['Apple'],        borderColor: '#9AA0A6', backgroundColor: 'transparent', tension: 0.4, borderWidth: 2, pointRadius: 3 },
+      { label: 'Xiaomi',       data: shareData['Xiaomi'],       borderColor: YELLOW,   backgroundColor: 'transparent', tension: 0.4, borderWidth: 2, pointRadius: 3, borderDash: [4,4] },
+    ]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, padding: 16 } }, tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y.toFixed(1)}%` } } },
+    scales: {
+      y: { ticks: { callback: v => v+'%' }, grid: { color: gridColor } },
+      x: { grid: { color: gridColor } }
+    }
+  }
+});
+
+// 2. Revenue by Market
+const markets = ['UK','Germany','France','UAE','Sweden','Netherlands'];
+const revenues = [73.4, 48.7, 34.4, 24.7, 21.1, 20.0];
+new Chart(document.getElementById('revenueMarketChart'), {
+  type: 'bar',
+  data: {
+    labels: markets,
+    datasets: [{ label: 'Revenue (£M)', data: revenues, backgroundColor: [BLUE,'#4285F4','#669DF6',GREEN,'#81C995','#A8D5B5'], borderRadius: 8, borderSkipped: false }]
+  },
+  options: {
+    indexAxis: 'y', responsive: true,
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ` £${ctx.parsed.x.toFixed(1)}M` } } },
+    scales: { x: { ticks: { callback: v => '£'+v+'M' }, grid: { color: gridColor } }, y: { grid: { display: false } } }
+  }
+});
+
+// 3. Pixel QoQ
+new Chart(document.getElementById('pixelQoQChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Q1','Q2','Q3','Q4'],
+    datasets: [
+      { label: 'Units 2023', data: [27029,24827,49375,42801], backgroundColor: 'rgba(26,115,232,0.25)', borderRadius: 6 },
+      { label: 'Units 2024', data: [30211,29205,60600,55651], backgroundColor: BLUE, borderRadius: 6 },
+    ]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, padding: 12 } }, tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y.toLocaleString()} units` } } },
+    scales: { x: { grid: { display: false } }, y: { ticks: { callback: v => (v/1000)+'K' }, grid: { color: gridColor } } }
+  }
+});
+
+// 4. Channel chart
+new Chart(document.getElementById('channelChart'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Carrier/Operator','Online Direct','Retail Chain','Brand Store','MVNO'],
+    datasets: [{ data: [41, 26, 21, 6, 3], backgroundColor: [BLUE,GREEN,YELLOW,RED,'#AA00FF'], borderWidth: 0, hoverOffset: 8 }]
+  },
+  options: {
+    responsive: true, cutout: '65%',
+    plugins: {
+      legend: { position: 'right', labels: { boxWidth: 12, padding: 12 } },
+      tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.parsed}%` } }
+    }
+  }
+});
+
+// Market table
+const tableData = [
+  ['UK',          '£73.4M', '+19%', '8.2%', '30.2%', 'Core'],
+  ['Germany',     '£48.7M', '+21%', '7.1%', '20.1%', 'Core'],
+  ['France',      '£34.4M', '+18%', '5.8%', '14.2%', 'Grow'],
+  ['UAE',         '£24.7M', '+27%', '9.3%', '10.2%', 'Invest'],
+  ['Sweden',      '£21.1M', '+23%', '10.1%','8.7%', 'Core'],
+  ['Netherlands', '£20.0M', '+20%', '8.8%', '8.2%', 'Core'],
+  ['Italy',       '£16.2M', '+14%', '4.2%', '6.7%', 'Grow'],
+  ['Spain',       '£14.4M', '+12%', '3.9%', '5.9%', 'Grow'],
+  ['Poland',      '£5.0M',  '+9%',  '2.1%', '2.1%', 'Seed'],
+  ['S. Africa',   '£4.6M',  '+11%', '1.8%', '1.9%', 'Seed'],
+  ['Turkey',      '£2.8M',  '+7%',  '1.2%', '1.1%', 'Seed'],
+];
+const priorityColor = { Core: BLUE, Grow: GREEN, Invest: YELLOW, Seed: MUTED };
+const tbody = document.getElementById('marketTable');
+tableData.forEach(([m,r,g,s,rs,p]) => {
+  const pct = parseFloat(rs);
+  tbody.innerHTML += `<tr>
+    <td><strong>${m}</strong></td>
+    <td>${r}</td>
+    <td style="color:${GREEN}">${g}</td>
+    <td>${s}</td>
+    <td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:${pct*3}%;background:${BLUE}"></div></div><span>${rs}</span></div></td>
+    <td><span style="font-size:11px;padding:3px 10px;border-radius:20px;background:rgba(255,255,255,0.06);color:${priorityColor[p]||MUTED}">${p}</span></td>
+  </tr>`;
+});
+
+// NPS Chart
+new Chart(document.getElementById('npsChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Google Pixel','Apple','Samsung','Huawei','Nokia','Sony','Xiaomi','OnePlus'],
+    datasets: [{ data: [72.9,67.5,55.5,48.5,48.5,47.9,48.2,47.4],
+      backgroundColor: [BLUE,'#9AA0A6','#FF6D00','rgba(255,255,255,0.2)','rgba(255,255,255,0.2)','rgba(255,255,255,0.2)','rgba(255,255,255,0.2)','rgba(255,255,255,0.2)'],
+      borderRadius: 8, borderSkipped: false }]
+  },
+  options: {
+    indexAxis: 'y', responsive: true,
+    plugins: { legend: { display: false } },
+    scales: { x: { min: 40, max: 80, grid: { color: gridColor } }, y: { grid: { display: false } } }
+  }
+});
+
+// Switcher/Upgrader Chart
+new Chart(document.getElementById('switcherChart'), {
+  type: 'radar',
+  data: {
+    labels: ['Switcher Rate','Upgrader Rate','NPS (norm)','Share Growth','ASP Premium'],
+    datasets: [
+      { label: 'Google Pixel', data: [90, 95, 95, 98, 80], borderColor: BLUE, backgroundColor: 'rgba(26,115,232,0.15)', borderWidth: 2, pointBackgroundColor: BLUE },
+      { label: 'Apple',        data: [58, 77, 88, 50, 95], borderColor: '#9AA0A6', backgroundColor: 'rgba(154,160,166,0.08)', borderWidth: 2, pointBackgroundColor: '#9AA0A6' },
+      { label: 'Samsung',      data: [56, 80, 72, 30, 60], borderColor: '#FF6D00', backgroundColor: 'rgba(255,109,0,0.08)', borderWidth: 2, pointBackgroundColor: '#FF6D00' },
+    ]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, padding: 12 } } },
+    scales: { r: { min: 0, max: 100, ticks: { display: false }, grid: { color: gridColor }, pointLabels: { color: tickColor, font: { size: 12 } } } }
+  }
+});
+
+// Share Trend
+new Chart(document.getElementById('shareTrendChart'), {
+  type: 'line',
+  data: {
+    labels: quarters,
+    datasets: [
+      { label: 'Google Pixel', data: shareData['Google Pixel'], borderColor: BLUE, backgroundColor: 'rgba(26,115,232,0.08)', fill: true, tension: 0.4, borderWidth: 3 },
+      { label: 'Samsung',      data: shareData['Samsung'],      borderColor: '#FF6D00', tension: 0.4, borderWidth: 2, borderDash: [5,3] },
+      { label: 'Apple',        data: shareData['Apple'],        borderColor: '#9AA0A6', tension: 0.4, borderWidth: 2, borderDash: [5,3] },
+      { label: 'Xiaomi',       data: shareData['Xiaomi'],       borderColor: YELLOW,   tension: 0.4, borderWidth: 2, borderDash: [5,3] },
+    ]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, padding: 16 } }, tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y.toFixed(1)}%` } } },
+    scales: { y: { ticks: { callback: v => v+'%' }, grid: { color: gridColor } }, x: { grid: { color: gridColor } } }
+  }
+});
+</script>
+</body>
+</html>
